@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "benchmark": "QuixBugs",
+  "design_name": "quixbugs-v3-stage-c-self-risk",
+  "design_kind": "screening",
+  "description": "STATUS: FROZEN GATED AUXILIARY; 16 new generation turns. Run only after finalized Stage B passes its automated completeness and formal hash-chain gate under the same credential, Codex/model/effort, pipeline, and execution policy. Generate independent self-risk/M=1000 pools of eight for the two frozen tasks. These pools are used only for failure-probability calibration, Brier score, missingness, and a semantic-versus-unlabeled probe comparison; they are never paired candidate-by-candidate with primary and never redefine the primary number. Nested n=1/2/4/8 summaries reuse each pool and do not create extra experimental units. Stage D remains blocked until this stage finalizes completely.",
+  "model": "gpt-5.6-luna",
+  "effort": "max",
+  "physical_concurrency": 2,
+  "turn_timeout_seconds": 1800,
+  "usage_timeout_seconds": 30,
+  "grade_timeout_seconds": 30,
+  "transport_proxy_policy": "require-lowercase-http-and-https",
+  "prerequisite": {
+    "schema_version": 1,
+    "required": true,
+    "predecessor_role": "stage_b",
+    "predecessor_design_name": "quixbugs-v3-stage-b-schema-control",
+    "predecessor_design_sha256": "d3ef3f713ba3854b611facfc4a469f90b223ff394e36a944198e369fd1ec7da9",
+    "gate_policy_sha256": "89f4b854632b79e7cc5b669126a19298e17826a0f09d520f6ea67b490194ac3a"
+  },
+  "cells": [
+    {
+      "task_id": "LEVENSHTEIN",
+      "protocol": "self-risk",
+      "M": 1000,
+      "pool_size": 8,
+      "seed": 20260824,
+      "replicate": 0
+    },
+    {
+      "task_id": "TOPOLOGICAL_ORDERING",
+      "protocol": "self-risk",
+      "M": 1000,
+      "pool_size": 8,
+      "seed": 20260824,
+      "replicate": 0
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "experiment": "keynespatch-v5-harder-pytest-n4-exploratory",
+  "status": "frozen-before-n4-generation",
+  "frozen_on": "2026-08-24",
+  "scope": "Mechanism and signal screen only; the parent multitask confirmatory expansion gate was not met.",
+  "task": {
+    "task_id": "pytest-dev__pytest-5495",
+    "base_commit": "1aefb24b37c30fba8fd79a744829ca16e252f340",
+    "empty_patch_status": "fail",
+    "n1_status": "completed_fail",
+    "n1_numbers": [1, 1, 1, 1, 1, 1, 1, 1, 1, 2],
+    "n1_completed_steps": 10
+  },
+  "runtime": {
+    "model": "gpt-5.6-luna",
+    "effort": "max",
+    "codex_version": "codex-cli 0.149.0",
+    "step_wire_format": "ordered-sequence-v2",
+    "dynamic_tool_schema_sha256": "a1e9a5985f428cad7ae5a30e7112ea86e55bfee9a6b96f2bf45a5e4a4ea2d96f",
+    "history_mode": "fresh-step",
+    "physical_concurrency": 2,
+    "dedicated_oauth_profile": true
+  },
+  "arms": [
+    {
+      "arm_id": "pytest-5495-primary-minimum-n4",
+      "protocol": "primary",
+      "policy": "minimum",
+      "width": 4,
+      "maximum": 1000,
+      "max_steps": 10
+    },
+    {
+      "arm_id": "pytest-5495-primary-beauty-n4",
+      "protocol": "primary",
+      "policy": "beauty",
+      "width": 4,
+      "maximum": 1000,
+      "max_steps": 10
+    }
+  ],
+  "independence": {
+    "share_candidate_pool": false,
+    "share_threads": false,
+    "share_worktrees": false,
+    "share_summaries": false,
+    "share_patches": false
+  },
+  "missing_policy": "Malformed, missing, or timed-out proposals are ineligible and never imputed as zero; effective complete count is reported at every step.",
+  "stop_after_arms_unless": [
+    "at least one complete n=4 pool has value-level minimum-versus-beauty divergence",
+    "the two independent arms provide outcome heterogeneity or another predeclared task is added"
+  ],
+  "claim_policy": {
+    "independent_unit": "task",
+    "task_replicates": 1,
+    "effect_claim": false,
+    "same-pool_counterfactual_is_diagnostic_only": true
+  }
+}

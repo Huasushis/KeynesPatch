@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "benchmark": "QuixBugs",
+  "design_name": "quixbugs-v3-stage1",
+  "design_kind": "screening",
+  "description": "STATUS: SUPERSEDED LEGACY DESIGN — DO NOT RUN. This historical 88-turn all-in-one screen is retained only so earlier plans remain auditable. It has been replaced by the immutable gated manifests quixbugs_stage_a_primary_core.json through quixbugs_stage_d_range_mechanics.json; those stages cap post-smoke generation at 56 turns and must be run only in their documented order. This legacy design is not a complete factorial design and must not be reported as a representative QuixBugs benchmark.",
+  "model": "gpt-5.6-luna",
+  "effort": "max",
+  "physical_concurrency": 2,
+  "turn_timeout_seconds": 1800,
+  "usage_timeout_seconds": 30,
+  "grade_timeout_seconds": 30,
+  "transport_proxy_policy": "require-lowercase-http-and-https",
+  "cells": [
+    {
+      "task_id": "GCD",
+      "protocol": "vanilla",
+      "M": 1000,
+      "pool_size": 8,
+      "seed": 20260822,
+      "replicate": 0
+    },
+    {
+      "task_id": "GCD",
+      "protocol": "primary",
+      "M": 1000,
+      "pool_size": 8,
+      "seed": 20260822,
+      "replicate": 0
+    },
+    {
+      "task_id": "GCD",
+      "protocol": "self-risk",
+      "M": 1000,
+      "pool_size": 8,
+      "seed": 20260822,
+      "replicate": 0
+    },
+    {
+      "task_id": "GCD",
+      "protocol": "primary",
+      "M": 100,
+      "pool_size": 4,
+      "seed": 20260822,
+      "replicate": 0
+    },
+    {
+      "task_id": "GCD",
+      "protocol": "self-risk",
+      "M": 100,
+      "pool_size": 4,
+      "seed": 20260822,
+      "replicate": 0
+    },
+    {
+      "task_id": "GCD",
+      "protocol": "self-risk",
+      "M": 10000,
+      "pool_size": 4,
+      "seed": 20260822,
+      "replicate": 0
+    },
+    {
+      "task_id": "GCD",
+      "protocol": "primary",
+      "M": 10000,
+      "pool_size": 4,
+      "seed": 20260822,
+      "replicate": 0
+    },
+    {
+      "task_id": "LEVENSHTEIN",
+      "protocol": "primary",
+      "M": 1000,
+      "pool_size": 8,
+      "seed": 20260822,
+      "replicate": 0
+    },
+    {
+      "task_id": "LEVENSHTEIN",
+      "protocol": "self-risk",
+      "M": 1000,
+      "pool_size": 8,
+      "seed": 20260822,
+      "replicate": 0
+    },
+    {
+      "task_id": "LEVENSHTEIN",
+      "protocol": "vanilla",
+      "M": 1000,
+      "pool_size": 8,
+      "seed": 20260822,
+      "replicate": 0
+    },
+    {
+      "task_id": "TOPOLOGICAL_ORDERING",
+      "protocol": "self-risk",
+      "M": 1000,
+      "pool_size": 8,
+      "seed": 20260822,
+      "replicate": 0
+    },
+    {
+      "task_id": "TOPOLOGICAL_ORDERING",
+      "protocol": "vanilla",
+      "M": 1000,
+      "pool_size": 8,
+      "seed": 20260822,
+      "replicate": 0
+    },
+    {
+      "task_id": "TOPOLOGICAL_ORDERING",
+      "protocol": "primary",
+      "M": 1000,
+      "pool_size": 8,
+      "seed": 20260822,
+      "replicate": 0
+    }
+  ]
+}

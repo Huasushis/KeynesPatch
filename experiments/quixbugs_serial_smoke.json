@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "benchmark": "QuixBugs",
+  "design_name": "quixbugs-v3-serial-coding-smoke",
+  "design_kind": "screening",
+  "description": "STATUS: FROZEN PRE-SMOKE SERIAL CODING GATE; 1 generation turn. Run only after oauth_diagnostic passes, with the isolated experiment profile and required transport proxies, and before quixbugs_smoke.json. The automated finalized-public gate requires the assigned GCD primary trajectory, structured response, usage record, durable patch export, grader record, formal evidence, and hash chain to be complete. Any transport, schema, usage, patch-export, grader, identity, or evidence incompleteness blocks smoke; this run is not an effect estimate.",
+  "model": "gpt-5.6-luna",
+  "effort": "max",
+  "physical_concurrency": 1,
+  "turn_timeout_seconds": 900,
+  "usage_timeout_seconds": 30,
+  "grade_timeout_seconds": 30,
+  "transport_proxy_policy": "require-lowercase-http-and-https",
+  "prerequisite": {
+    "schema_version": 1,
+    "required": false,
+    "predecessor_role": null,
+    "predecessor_design_name": null,
+    "predecessor_design_sha256": null,
+    "gate_policy_sha256": "1c56daa999b8a82d560e016585632e3b4f769da126d4af415df08149d911d95f"
+  },
+  "cells": [
+    {
+      "task_id": "GCD",
+      "protocol": "primary",
+      "M": 1000,
+      "pool_size": 1,
+      "seed": 20260821,
+      "replicate": 0
+    }
+  ]
+}

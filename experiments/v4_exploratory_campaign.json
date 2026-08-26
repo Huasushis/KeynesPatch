@@ -1,0 +1,105 @@
+{
+  "schema_version": 1,
+  "experiment": "keynespatch-v4-exploratory-campaign",
+  "status": "executed-exploratory",
+  "executed_on": "2026-08-23",
+  "benchmark": {
+    "name": "QuixBugs",
+    "pool_manifest": "experiments/quixbugs_difficulty_pool.json",
+    "sanitized_base_commit": "661004b55985557eff2c11b0267ed1344bcb6e0a"
+  },
+  "runtime": {
+    "model": "gpt-5.6-luna",
+    "effort": "max",
+    "codex_version": "codex-cli 0.149.0",
+    "codex_sha256": "bbc3341e44c9ead340ed9570c17be936e37870f570751a941699ffd04d672827",
+    "physical_concurrency": 2,
+    "isolated_oauth_profile": true,
+    "controlled_clean": true
+  },
+  "defaults": {
+    "protocol": "primary",
+    "maximum": 1000,
+    "selector": "minimum",
+    "tie_seed": 20260823
+  },
+  "cells": [
+    {
+      "cell_id": "difficulty-shortest-path-length",
+      "task_id": "SHORTEST_PATH_LENGTH",
+      "rounds": 1,
+      "width": 4,
+      "history_mode": "lineage",
+      "protocol": "primary",
+      "maximum": 1000
+    },
+    {
+      "cell_id": "history-lineage",
+      "task_id": "SHORTEST_PATH_LENGTH",
+      "rounds": 3,
+      "width": 2,
+      "history_mode": "lineage",
+      "protocol": "primary",
+      "maximum": 1000
+    },
+    {
+      "cell_id": "history-patch-only",
+      "task_id": "SHORTEST_PATH_LENGTH",
+      "rounds": 3,
+      "width": 2,
+      "history_mode": "patch-only",
+      "protocol": "primary",
+      "maximum": 1000
+    },
+    {
+      "cell_id": "schema-summary-only",
+      "task_id": "SHORTEST_PATH_LENGTH",
+      "rounds": 1,
+      "width": 4,
+      "history_mode": "lineage",
+      "protocol": "summary-only",
+      "maximum": 1000,
+      "selector": "reference"
+    },
+    {
+      "cell_id": "difficulty-shortest-paths",
+      "task_id": "SHORTEST_PATHS",
+      "rounds": 1,
+      "width": 4,
+      "history_mode": "lineage",
+      "protocol": "primary",
+      "maximum": 1000
+    },
+    {
+      "cell_id": "range-m100",
+      "task_id": "SHORTEST_PATHS",
+      "rounds": 1,
+      "width": 2,
+      "history_mode": "lineage",
+      "protocol": "primary",
+      "maximum": 100
+    },
+    {
+      "cell_id": "range-m10000",
+      "task_id": "SHORTEST_PATHS",
+      "rounds": 1,
+      "width": 2,
+      "history_mode": "lineage",
+      "protocol": "primary",
+      "maximum": 10000
+    }
+  ],
+  "analysis_policy": {
+    "independent_unit": "round-one root candidate",
+    "continuation_policy": "report separately by history mode and round",
+    "token_delta_policy": "subtract every inherited parent-winner token counter",
+    "minimum_correlation_sample": 4,
+    "effect_claim": false
+  },
+  "stop_reason": [
+    "primary numbers remained concentrated at the lower boundary",
+    "minimum and two-thirds-mean winners never disagreed",
+    "the only failed patch in a width-four mixed-outcome pool was selected by both selectors",
+    "default-range number had no compelling association with reasoning tokens, total tokens, duration, or command count"
+  ]
+}

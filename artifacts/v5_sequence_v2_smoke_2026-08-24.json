@@ -1,0 +1,129 @@
+{
+  "capability": {
+    "dynamic_call_paused_before_execution": true,
+    "number": 1,
+    "probe_model_call_usage": {
+      "cachedInputTokens": 0,
+      "inputTokens": 7914,
+      "outputTokens": 265,
+      "reasoningOutputTokens": 192,
+      "totalTokens": 8179
+    },
+    "side_effect_action": "finish",
+    "status": "pass",
+    "thread_cleanup_verified": true,
+    "worktree_removed": true
+  },
+  "design": "v5-dynamic-tool-action-boundary",
+  "dynamic_tool_schema_sha256": "a1e9a5985f428cad7ae5a30e7112ea86e55bfee9a6b96f2bf45a5e4a4ea2d96f",
+  "interpretation": {
+    "raw_token_order_observable": false,
+    "scope": "transport and n=1 repository smoke only",
+    "selector_effect_estimable": false,
+    "wire_order_guarantee": "JSON array position is validated in the parsed reverse request"
+  },
+  "recorded_date": "2026-08-24",
+  "repository_smoke": {
+    "base_commit": "514579c655bf22e2af14f0743376ae1d7befe345",
+    "complete_turn_total_tokens": 75140,
+    "final_grade": "pass",
+    "final_patch_sha256": "fe690e17635cc74240c7d96e21b31aa85c95eba44e371fe70cc145e9d67c0b9c",
+    "maximum": 1000,
+    "policy": "minimum",
+    "probe_model_call_total_tokens": 35410,
+    "protocol": "primary",
+    "steps": [
+      {
+        "complete_turn_usage": {
+          "cachedInputTokens": 7936,
+          "inputTokens": 18895,
+          "outputTokens": 2053,
+          "reasoningOutputTokens": 1862,
+          "totalTokens": 20948
+        },
+        "mean": 1.0,
+        "number": 1,
+        "parsed_sequence_order_verified": true,
+        "pre_number_state_summary_injected": false,
+        "probe_model_call_usage": {
+          "cachedInputTokens": 0,
+          "inputTokens": 8098,
+          "outputTokens": 1683,
+          "reasoningOutputTokens": 1552,
+          "totalTokens": 9781
+        },
+        "raw_upstream_argument_order_observable": false,
+        "step": 1,
+        "winner_action_kind": "command",
+        "winner_grade_status": "fail",
+        "winner_patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "complete_turn_usage": {
+          "cachedInputTokens": 8960,
+          "inputTokens": 20922,
+          "outputTokens": 1057,
+          "reasoningOutputTokens": 783,
+          "totalTokens": 21979
+        },
+        "mean": 1.0,
+        "number": 1,
+        "parsed_sequence_order_verified": true,
+        "pre_number_state_summary_injected": true,
+        "probe_model_call_usage": {
+          "cachedInputTokens": 0,
+          "inputTokens": 9148,
+          "outputTokens": 470,
+          "reasoningOutputTokens": 267,
+          "totalTokens": 9618
+        },
+        "raw_upstream_argument_order_observable": false,
+        "step": 2,
+        "winner_action_kind": "command",
+        "winner_grade_status": "fail",
+        "winner_patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "complete_turn_usage": {
+          "cachedInputTokens": 9984,
+          "inputTokens": 26420,
+          "outputTokens": 5793,
+          "reasoningOutputTokens": 5439,
+          "totalTokens": 32213
+        },
+        "mean": 1.0,
+        "number": 1,
+        "parsed_sequence_order_verified": true,
+        "pre_number_state_summary_injected": true,
+        "probe_model_call_usage": {
+          "cachedInputTokens": 0,
+          "inputTokens": 10355,
+          "outputTokens": 5656,
+          "reasoningOutputTokens": 5351,
+          "totalTokens": 16011
+        },
+        "raw_upstream_argument_order_observable": false,
+        "step": 3,
+        "winner_action_kind": "replace",
+        "winner_grade_status": "pass",
+        "winner_patch_sha256": "fe690e17635cc74240c7d96e21b31aa85c95eba44e371fe70cc145e9d67c0b9c"
+      }
+    ],
+    "task_id": "sympy__sympy-24066",
+    "thread_cleanup_verified": true,
+    "width": 1,
+    "worktrees_removed": true
+  },
+  "runtime": {
+    "codex": "codex-cli 0.149.0",
+    "effort": "max",
+    "history_mode": "fresh-step",
+    "model": "gpt-5.6-luna"
+  },
+  "schema_version": 1,
+  "source_evidence": {
+    "campaign_sha256": "3ea21bd4b4625f987d99785574906228185b4583df3f8a0e60f7b106b03e48ca",
+    "capability_sha256": "b7944c5ef121ed8068eb7fa546bf85a5d74b61826e51c59a6aa12a9edfc48d83"
+  },
+  "step_wire_format": "ordered-sequence-v2"
+}

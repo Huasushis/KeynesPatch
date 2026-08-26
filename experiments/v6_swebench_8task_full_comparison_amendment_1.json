@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "design": "v6-swebench-lite-8task-full-comparison",
+  "status": "post-start-documentation-only-correction",
+  "recorded_date": "2026-08-25",
+  "parent_manifest": "v6_swebench_8task_full_comparison.json",
+  "parent_manifest_sha256": "b89de5d794c39261a36a6c06e346bfa96d646e5f58219d99545c0ae6b0f12468",
+  "timing": {
+    "model_generation_had_started": true,
+    "terminal_cells_visible_before_this_record": 11,
+    "outcomes_visible_before_this_record": {
+      "pass": 0,
+      "fail": 11
+    },
+    "eligible_as_preregistration_change": false
+  },
+  "correction": {
+    "manifest_location": "arms[self_risk].external_selector_disclosed_to_model",
+    "frozen_manifest_value": true,
+    "executed_campaign_attestation_value": false,
+    "explanation": "The frozen manifest used disclosure too broadly. The self-risk prompt discloses that number / 1000 is predicted frozen-grader failure probability, but it does not disclose that the external broker selects the minimum submitted prediction.",
+    "executed_condition_label": "disclosed failure-probability meaning plus hidden external minimum selector"
+  },
+  "unchanged": {
+    "task_instances": true,
+    "task_order": true,
+    "arm_order": true,
+    "model_facing_prompts": true,
+    "output_schemas": true,
+    "external_selectors": true,
+    "width_range_and_step_budget": true,
+    "runtime_and_concurrency": true,
+    "stopping_rules": true,
+    "outcome_denominators": true,
+    "analysis_contrasts": true
+  },
+  "analysis_requirement": "Reports must retain the frozen manifest value and the executed campaign attestation, label the discrepancy as post-start, and must not describe the self-risk arm as explicitly telling candidates that the minimum prediction will pass."
+}

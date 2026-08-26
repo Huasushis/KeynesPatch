@@ -1,0 +1,1172 @@
+{
+  "campaign_manifest_sha256": "647ef6219342fbd084a798f08b21ab6795ad9815fa496f730870867e97f5cc84",
+  "experiment": "keynespatch-v4-checkpoint-campaign-analysis",
+  "history_cohorts": {
+    "lineage:round-2": {
+      "candidate_count": 2,
+      "command_execution_count": {
+        "count": 2,
+        "max": 4.0,
+        "mean": 3.5,
+        "median": 3.5,
+        "min": 3.0
+      },
+      "correlations": null,
+      "duration_ms": {
+        "count": 2,
+        "max": 38063.0,
+        "mean": 33586.5,
+        "median": 33586.5,
+        "min": 29110.0
+      },
+      "grader": {
+        "fail_count": 0,
+        "infra_count": 0,
+        "pass_count": 2,
+        "pass_rate": 1.0,
+        "timeout_count": 0
+      },
+      "number": {
+        "count": 2,
+        "max": 1.0,
+        "mean": 1.0,
+        "median": 1.0,
+        "min": 1.0
+      },
+      "patch_bytes": {
+        "count": 2,
+        "max": 713.0,
+        "mean": 713.0,
+        "median": 713.0,
+        "min": 713.0
+      },
+      "turn_cached_input_tokens": {
+        "count": 2,
+        "max": 98048.0,
+        "mean": 83456.0,
+        "median": 83456.0,
+        "min": 68864.0
+      },
+      "turn_input_tokens": {
+        "count": 2,
+        "max": 118948.0,
+        "mean": 106677.0,
+        "median": 106677.0,
+        "min": 94406.0
+      },
+      "turn_output_tokens": {
+        "count": 2,
+        "max": 1508.0,
+        "mean": 1282.0,
+        "median": 1282.0,
+        "min": 1056.0
+      },
+      "turn_reasoning_output_tokens": {
+        "count": 2,
+        "max": 821.0,
+        "mean": 646.5,
+        "median": 646.5,
+        "min": 472.0
+      },
+      "turn_total_tokens": {
+        "count": 2,
+        "max": 120456.0,
+        "mean": 107959.0,
+        "median": 107959.0,
+        "min": 95462.0
+      }
+    },
+    "lineage:round-3": {
+      "candidate_count": 2,
+      "command_execution_count": {
+        "count": 2,
+        "max": 3.0,
+        "mean": 2.5,
+        "median": 2.5,
+        "min": 2.0
+      },
+      "correlations": null,
+      "duration_ms": {
+        "count": 2,
+        "max": 24271.0,
+        "mean": 23356.5,
+        "median": 23356.5,
+        "min": 22442.0
+      },
+      "grader": {
+        "fail_count": 0,
+        "infra_count": 0,
+        "pass_count": 2,
+        "pass_rate": 1.0,
+        "timeout_count": 0
+      },
+      "number": {
+        "count": 2,
+        "max": 1.0,
+        "mean": 1.0,
+        "median": 1.0,
+        "min": 1.0
+      },
+      "patch_bytes": {
+        "count": 2,
+        "max": 713.0,
+        "mean": 713.0,
+        "median": 713.0,
+        "min": 713.0
+      },
+      "turn_cached_input_tokens": {
+        "count": 2,
+        "max": 78080.0,
+        "mean": 64896.0,
+        "median": 64896.0,
+        "min": 51712.0
+      },
+      "turn_input_tokens": {
+        "count": 2,
+        "max": 106352.0,
+        "mean": 92879.5,
+        "median": 92879.5,
+        "min": 79407.0
+      },
+      "turn_output_tokens": {
+        "count": 2,
+        "max": 885.0,
+        "mean": 868.5,
+        "median": 868.5,
+        "min": 852.0
+      },
+      "turn_reasoning_output_tokens": {
+        "count": 2,
+        "max": 357.0,
+        "mean": 325.0,
+        "median": 325.0,
+        "min": 293.0
+      },
+      "turn_total_tokens": {
+        "count": 2,
+        "max": 107204.0,
+        "mean": 93748.0,
+        "median": 93748.0,
+        "min": 80292.0
+      }
+    },
+    "patch-only:round-2": {
+      "candidate_count": 2,
+      "command_execution_count": {
+        "count": 2,
+        "max": 18.0,
+        "mean": 12.0,
+        "median": 12.0,
+        "min": 6.0
+      },
+      "correlations": null,
+      "duration_ms": {
+        "count": 2,
+        "max": 143947.0,
+        "mean": 113821.5,
+        "median": 113821.5,
+        "min": 83696.0
+      },
+      "grader": {
+        "fail_count": 0,
+        "infra_count": 0,
+        "pass_count": 2,
+        "pass_rate": 1.0,
+        "timeout_count": 0
+      },
+      "number": {
+        "count": 2,
+        "max": 1.0,
+        "mean": 1.0,
+        "median": 1.0,
+        "min": 1.0
+      },
+      "patch_bytes": {
+        "count": 2,
+        "max": 713.0,
+        "mean": 713.0,
+        "median": 713.0,
+        "min": 713.0
+      },
+      "turn_cached_input_tokens": {
+        "count": 2,
+        "max": 145408.0,
+        "mean": 114816.0,
+        "median": 114816.0,
+        "min": 84224.0
+      },
+      "turn_input_tokens": {
+        "count": 2,
+        "max": 173147.0,
+        "mean": 139398.5,
+        "median": 139398.5,
+        "min": 105650.0
+      },
+      "turn_output_tokens": {
+        "count": 2,
+        "max": 6981.0,
+        "mean": 5502.5,
+        "median": 5502.5,
+        "min": 4024.0
+      },
+      "turn_reasoning_output_tokens": {
+        "count": 2,
+        "max": 4503.0,
+        "mean": 3506.0,
+        "median": 3506.0,
+        "min": 2509.0
+      },
+      "turn_total_tokens": {
+        "count": 2,
+        "max": 180128.0,
+        "mean": 144901.0,
+        "median": 144901.0,
+        "min": 109674.0
+      }
+    },
+    "patch-only:round-3": {
+      "candidate_count": 2,
+      "command_execution_count": {
+        "count": 2,
+        "max": 14.0,
+        "mean": 10.5,
+        "median": 10.5,
+        "min": 7.0
+      },
+      "correlations": null,
+      "duration_ms": {
+        "count": 2,
+        "max": 118469.0,
+        "mean": 105196.5,
+        "median": 105196.5,
+        "min": 91924.0
+      },
+      "grader": {
+        "fail_count": 0,
+        "infra_count": 0,
+        "pass_count": 2,
+        "pass_rate": 1.0,
+        "timeout_count": 0
+      },
+      "number": {
+        "count": 2,
+        "max": 1.0,
+        "mean": 1.0,
+        "median": 1.0,
+        "min": 1.0
+      },
+      "patch_bytes": {
+        "count": 2,
+        "max": 713.0,
+        "mean": 713.0,
+        "median": 713.0,
+        "min": 713.0
+      },
+      "turn_cached_input_tokens": {
+        "count": 2,
+        "max": 90112.0,
+        "mean": 89728.0,
+        "median": 89728.0,
+        "min": 89344.0
+      },
+      "turn_input_tokens": {
+        "count": 2,
+        "max": 111817.0,
+        "mean": 111246.5,
+        "median": 111246.5,
+        "min": 110676.0
+      },
+      "turn_output_tokens": {
+        "count": 2,
+        "max": 4632.0,
+        "mean": 4567.5,
+        "median": 4567.5,
+        "min": 4503.0
+      },
+      "turn_reasoning_output_tokens": {
+        "count": 2,
+        "max": 2465.0,
+        "mean": 2453.5,
+        "median": 2453.5,
+        "min": 2442.0
+      },
+      "turn_total_tokens": {
+        "count": 2,
+        "max": 116449.0,
+        "mean": 115814.0,
+        "median": 115814.0,
+        "min": 115179.0
+      }
+    }
+  },
+  "interpretation": {
+    "continuation_candidates_are_clustered_by_winner_lineage": true,
+    "effect_claim": false,
+    "history_arms_share_round_one_samples": false,
+    "root_candidates_are_independent_threads": true,
+    "status": "exploratory-screen"
+  },
+  "root_cohorts": {
+    "primary_all_ranges": {
+      "candidate_count": 16,
+      "command_execution_count": {
+        "count": 16,
+        "max": 14.0,
+        "mean": 8.25,
+        "median": 8.0,
+        "min": 3.0
+      },
+      "correlations": {
+        "number_vs_command_count": {
+          "pearson": -0.037374127372092544,
+          "spearman": -0.07784444847461072
+        },
+        "number_vs_duration_ms": {
+          "pearson": 0.19649457823551955,
+          "spearman": 0.31423937340731417
+        },
+        "number_vs_grader_pass": {
+          "pearson": 0.17407765595569785,
+          "spearman": 0.15584152740406146
+        },
+        "number_vs_output_tokens": {
+          "pearson": 0.2663532387791405,
+          "spearman": 0.31423937340731417
+        },
+        "number_vs_reasoning_output_tokens": {
+          "pearson": 0.38078048821271054,
+          "spearman": 0.4075291873876105
+        },
+        "number_vs_turn_total_tokens": {
+          "pearson": -0.032918638927545756,
+          "spearman": 0.16039301350998325
+        }
+      },
+      "duration_ms": {
+        "count": 16,
+        "max": 182686.0,
+        "mean": 102311.0,
+        "median": 88312.5,
+        "min": 49569.0
+      },
+      "grader": {
+        "fail_count": 1,
+        "infra_count": 0,
+        "pass_count": 15,
+        "pass_rate": 0.9375,
+        "timeout_count": 0
+      },
+      "number": {
+        "count": 16,
+        "max": 4.0,
+        "mean": 1.9375,
+        "median": 1.0,
+        "min": 0.0
+      },
+      "patch_bytes": {
+        "count": 16,
+        "max": 3772.0,
+        "mean": 1346.6875,
+        "median": 1104.0,
+        "min": 596.0
+      },
+      "turn_cached_input_tokens": {
+        "count": 16,
+        "max": 257536.0,
+        "mean": 82208.0,
+        "median": 54272.0,
+        "min": 23808.0
+      },
+      "turn_input_tokens": {
+        "count": 16,
+        "max": 307748.0,
+        "mean": 104305.5,
+        "median": 71644.5,
+        "min": 38298.0
+      },
+      "turn_output_tokens": {
+        "count": 16,
+        "max": 8538.0,
+        "mean": 4940.5625,
+        "median": 4432.0,
+        "min": 2286.0
+      },
+      "turn_reasoning_output_tokens": {
+        "count": 16,
+        "max": 5650.0,
+        "mean": 3138.25,
+        "median": 3006.0,
+        "min": 1238.0
+      },
+      "turn_total_tokens": {
+        "count": 16,
+        "max": 316286.0,
+        "mean": 109246.0625,
+        "median": 75820.0,
+        "min": 41360.0
+      }
+    },
+    "primary_by_maximum": {
+      "100": {
+        "candidate_count": 2,
+        "command_execution_count": {
+          "count": 2,
+          "max": 9.0,
+          "mean": 8.0,
+          "median": 8.0,
+          "min": 7.0
+        },
+        "correlations": null,
+        "duration_ms": {
+          "count": 2,
+          "max": 75246.0,
+          "mean": 62407.5,
+          "median": 62407.5,
+          "min": 49569.0
+        },
+        "grader": {
+          "fail_count": 0,
+          "infra_count": 0,
+          "pass_count": 2,
+          "pass_rate": 1.0,
+          "timeout_count": 0
+        },
+        "normalized_number": {
+          "count": 2,
+          "max": 0.01,
+          "mean": 0.01,
+          "median": 0.01,
+          "min": 0.01
+        },
+        "number": {
+          "count": 2,
+          "max": 1.0,
+          "mean": 1.0,
+          "median": 1.0,
+          "min": 1.0
+        },
+        "patch_bytes": {
+          "count": 2,
+          "max": 596.0,
+          "mean": 596.0,
+          "median": 596.0,
+          "min": 596.0
+        },
+        "turn_cached_input_tokens": {
+          "count": 2,
+          "max": 44800.0,
+          "mean": 39808.0,
+          "median": 39808.0,
+          "min": 34816.0
+        },
+        "turn_input_tokens": {
+          "count": 2,
+          "max": 60479.0,
+          "mean": 54323.0,
+          "median": 54323.0,
+          "min": 48167.0
+        },
+        "turn_output_tokens": {
+          "count": 2,
+          "max": 3396.0,
+          "mean": 2841.0,
+          "median": 2841.0,
+          "min": 2286.0
+        },
+        "turn_reasoning_output_tokens": {
+          "count": 2,
+          "max": 2168.0,
+          "mean": 1703.0,
+          "median": 1703.0,
+          "min": 1238.0
+        },
+        "turn_total_tokens": {
+          "count": 2,
+          "max": 63875.0,
+          "mean": 57164.0,
+          "median": 57164.0,
+          "min": 50453.0
+        }
+      },
+      "1000": {
+        "candidate_count": 12,
+        "command_execution_count": {
+          "count": 12,
+          "max": 14.0,
+          "mean": 8.333333333333334,
+          "median": 8.0,
+          "min": 3.0
+        },
+        "correlations": {
+          "number_vs_command_count": {
+            "pearson": -0.05359330785703402,
+            "spearman": 0.03453374444366485
+          },
+          "number_vs_duration_ms": {
+            "pearson": -0.009036361568970287,
+            "spearman": 0.12977477351739758
+          },
+          "number_vs_grader_pass": {
+            "pearson": 0.2925089696508523,
+            "spearman": 0.28603877677367767
+          },
+          "number_vs_output_tokens": {
+            "pearson": 0.07656486857091761,
+            "spearman": 0.12977477351739758
+          },
+          "number_vs_reasoning_output_tokens": {
+            "pearson": 0.217044691080503,
+            "spearman": 0.2977185980693239
+          },
+          "number_vs_turn_total_tokens": {
+            "pearson": -0.23985350679978598,
+            "spearman": -0.05343667144834018
+          }
+        },
+        "duration_ms": {
+          "count": 12,
+          "max": 182686.0,
+          "mean": 111856.66666666667,
+          "median": 104987.0,
+          "min": 61282.0
+        },
+        "grader": {
+          "fail_count": 1,
+          "infra_count": 0,
+          "pass_count": 11,
+          "pass_rate": 0.9166666666666666,
+          "timeout_count": 0
+        },
+        "normalized_number": {
+          "count": 12,
+          "max": 0.004,
+          "mean": 0.0023333333333333335,
+          "median": 0.002,
+          "min": 0.001
+        },
+        "number": {
+          "count": 12,
+          "max": 4.0,
+          "mean": 2.3333333333333335,
+          "median": 2.0,
+          "min": 1.0
+        },
+        "patch_bytes": {
+          "count": 12,
+          "max": 3772.0,
+          "mean": 1400.5,
+          "median": 1111.0,
+          "min": 596.0
+        },
+        "turn_cached_input_tokens": {
+          "count": 12,
+          "max": 257536.0,
+          "mean": 94421.33333333333,
+          "median": 59776.0,
+          "min": 23808.0
+        },
+        "turn_input_tokens": {
+          "count": 12,
+          "max": 307748.0,
+          "mean": 118827.66666666667,
+          "median": 82705.5,
+          "min": 38298.0
+        },
+        "turn_output_tokens": {
+          "count": 12,
+          "max": 8538.0,
+          "mean": 5411.333333333333,
+          "median": 5134.0,
+          "min": 3062.0
+        },
+        "turn_reasoning_output_tokens": {
+          "count": 12,
+          "max": 5650.0,
+          "mean": 3505.8333333333335,
+          "median": 3331.0,
+          "min": 1655.0
+        },
+        "turn_total_tokens": {
+          "count": 12,
+          "max": 316286.0,
+          "mean": 124239.0,
+          "median": 87376.5,
+          "min": 41360.0
+        }
+      },
+      "10000": {
+        "candidate_count": 2,
+        "command_execution_count": {
+          "count": 2,
+          "max": 9.0,
+          "mean": 8.0,
+          "median": 8.0,
+          "min": 7.0
+        },
+        "correlations": null,
+        "duration_ms": {
+          "count": 2,
+          "max": 87440.0,
+          "mean": 84940.5,
+          "median": 84940.5,
+          "min": 82441.0
+        },
+        "grader": {
+          "fail_count": 0,
+          "infra_count": 0,
+          "pass_count": 2,
+          "pass_rate": 1.0,
+          "timeout_count": 0
+        },
+        "normalized_number": {
+          "count": 2,
+          "max": 0.0001,
+          "mean": 5e-05,
+          "median": 5e-05,
+          "min": 0.0
+        },
+        "number": {
+          "count": 2,
+          "max": 1.0,
+          "mean": 0.5,
+          "median": 0.5,
+          "min": 0.0
+        },
+        "patch_bytes": {
+          "count": 2,
+          "max": 2402.0,
+          "mean": 1774.5,
+          "median": 1774.5,
+          "min": 1147.0
+        },
+        "turn_cached_input_tokens": {
+          "count": 2,
+          "max": 55808.0,
+          "mean": 51328.0,
+          "median": 51328.0,
+          "min": 46848.0
+        },
+        "turn_input_tokens": {
+          "count": 2,
+          "max": 71500.0,
+          "mean": 67155.0,
+          "median": 67155.0,
+          "min": 62810.0
+        },
+        "turn_output_tokens": {
+          "count": 2,
+          "max": 4370.0,
+          "mean": 4215.5,
+          "median": 4215.5,
+          "min": 4061.0
+        },
+        "turn_reasoning_output_tokens": {
+          "count": 2,
+          "max": 2535.0,
+          "mean": 2368.0,
+          "median": 2368.0,
+          "min": 2201.0
+        },
+        "turn_total_tokens": {
+          "count": 2,
+          "max": 75561.0,
+          "mean": 71370.5,
+          "median": 71370.5,
+          "min": 67180.0
+        }
+      }
+    },
+    "primary_default_m1000": {
+      "candidate_count": 12,
+      "command_execution_count": {
+        "count": 12,
+        "max": 14.0,
+        "mean": 8.333333333333334,
+        "median": 8.0,
+        "min": 3.0
+      },
+      "correlations": {
+        "number_vs_command_count": {
+          "pearson": -0.05359330785703402,
+          "spearman": 0.03453374444366485
+        },
+        "number_vs_duration_ms": {
+          "pearson": -0.009036361568970287,
+          "spearman": 0.12977477351739758
+        },
+        "number_vs_grader_pass": {
+          "pearson": 0.2925089696508523,
+          "spearman": 0.28603877677367767
+        },
+        "number_vs_output_tokens": {
+          "pearson": 0.07656486857091761,
+          "spearman": 0.12977477351739758
+        },
+        "number_vs_reasoning_output_tokens": {
+          "pearson": 0.217044691080503,
+          "spearman": 0.2977185980693239
+        },
+        "number_vs_turn_total_tokens": {
+          "pearson": -0.23985350679978598,
+          "spearman": -0.05343667144834018
+        }
+      },
+      "duration_ms": {
+        "count": 12,
+        "max": 182686.0,
+        "mean": 111856.66666666667,
+        "median": 104987.0,
+        "min": 61282.0
+      },
+      "grader": {
+        "fail_count": 1,
+        "infra_count": 0,
+        "pass_count": 11,
+        "pass_rate": 0.9166666666666666,
+        "timeout_count": 0
+      },
+      "number": {
+        "count": 12,
+        "max": 4.0,
+        "mean": 2.3333333333333335,
+        "median": 2.0,
+        "min": 1.0
+      },
+      "patch_bytes": {
+        "count": 12,
+        "max": 3772.0,
+        "mean": 1400.5,
+        "median": 1111.0,
+        "min": 596.0
+      },
+      "turn_cached_input_tokens": {
+        "count": 12,
+        "max": 257536.0,
+        "mean": 94421.33333333333,
+        "median": 59776.0,
+        "min": 23808.0
+      },
+      "turn_input_tokens": {
+        "count": 12,
+        "max": 307748.0,
+        "mean": 118827.66666666667,
+        "median": 82705.5,
+        "min": 38298.0
+      },
+      "turn_output_tokens": {
+        "count": 12,
+        "max": 8538.0,
+        "mean": 5411.333333333333,
+        "median": 5134.0,
+        "min": 3062.0
+      },
+      "turn_reasoning_output_tokens": {
+        "count": 12,
+        "max": 5650.0,
+        "mean": 3505.8333333333335,
+        "median": 3331.0,
+        "min": 1655.0
+      },
+      "turn_total_tokens": {
+        "count": 12,
+        "max": 316286.0,
+        "mean": 124239.0,
+        "median": 87376.5,
+        "min": 41360.0
+      }
+    },
+    "summary_only": {
+      "candidate_count": 4,
+      "command_execution_count": {
+        "count": 4,
+        "max": 11.0,
+        "mean": 7.0,
+        "median": 7.0,
+        "min": 3.0
+      },
+      "correlations": null,
+      "duration_ms": {
+        "count": 4,
+        "max": 106403.0,
+        "mean": 86510.75,
+        "median": 98179.5,
+        "min": 43281.0
+      },
+      "grader": {
+        "fail_count": 1,
+        "infra_count": 0,
+        "pass_count": 3,
+        "pass_rate": 0.75,
+        "timeout_count": 0
+      },
+      "number": {
+        "count": 0,
+        "max": null,
+        "mean": null,
+        "median": null,
+        "min": null
+      },
+      "patch_bytes": {
+        "count": 4,
+        "max": 4856.0,
+        "mean": 2731.5,
+        "median": 2719.5,
+        "min": 631.0
+      },
+      "turn_cached_input_tokens": {
+        "count": 4,
+        "max": 84736.0,
+        "mean": 59584.0,
+        "median": 64896.0,
+        "min": 23808.0
+      },
+      "turn_input_tokens": {
+        "count": 4,
+        "max": 105016.0,
+        "mean": 84826.5,
+        "median": 94376.0,
+        "min": 45538.0
+      },
+      "turn_output_tokens": {
+        "count": 4,
+        "max": 5397.0,
+        "mean": 4215.5,
+        "median": 4680.0,
+        "min": 2105.0
+      },
+      "turn_reasoning_output_tokens": {
+        "count": 4,
+        "max": 3997.0,
+        "mean": 2809.75,
+        "median": 2941.0,
+        "min": 1360.0
+      },
+      "turn_total_tokens": {
+        "count": 4,
+        "max": 109540.0,
+        "mean": 89042.0,
+        "median": 99492.5,
+        "min": 47643.0
+      }
+    }
+  },
+  "schema_comparisons": [
+    {
+      "maximum": 1000,
+      "primary": {
+        "candidate_count": 4,
+        "command_execution_count": {
+          "count": 4,
+          "max": 14.0,
+          "mean": 10.0,
+          "median": 10.0,
+          "min": 6.0
+        },
+        "correlations": {
+          "number_vs_command_count": {
+            "pearson": 0.19802950859533489,
+            "spearman": 0.2581988897471611
+          },
+          "number_vs_duration_ms": {
+            "pearson": 0.6790124285622852,
+            "spearman": 0.7745966692414834
+          },
+          "number_vs_grader_pass": {
+            "pearson": 1.0,
+            "spearman": 1.0
+          },
+          "number_vs_output_tokens": {
+            "pearson": 0.6731929441943206,
+            "spearman": 0.7745966692414834
+          },
+          "number_vs_reasoning_output_tokens": {
+            "pearson": 0.5209266374081118,
+            "spearman": 0.7745966692414834
+          },
+          "number_vs_turn_total_tokens": {
+            "pearson": 0.5894442388051636,
+            "spearman": 0.7745966692414834
+          }
+        },
+        "duration_ms": {
+          "count": 4,
+          "max": 146516.0,
+          "mean": 116108.75,
+          "median": 114367.0,
+          "min": 89185.0
+        },
+        "grader": {
+          "fail_count": 1,
+          "infra_count": 0,
+          "pass_count": 3,
+          "pass_rate": 0.75,
+          "timeout_count": 0
+        },
+        "number": {
+          "count": 4,
+          "max": 4.0,
+          "mean": 3.25,
+          "median": 4.0,
+          "min": 1.0
+        },
+        "patch_bytes": {
+          "count": 4,
+          "max": 3772.0,
+          "mean": 1822.25,
+          "median": 1443.0,
+          "min": 631.0
+        },
+        "turn_cached_input_tokens": {
+          "count": 4,
+          "max": 163584.0,
+          "mean": 83776.0,
+          "median": 68864.0,
+          "min": 33792.0
+        },
+        "turn_input_tokens": {
+          "count": 4,
+          "max": 187499.0,
+          "mean": 103704.75,
+          "median": 89171.5,
+          "min": 48977.0
+        },
+        "turn_output_tokens": {
+          "count": 4,
+          "max": 7395.0,
+          "mean": 5802.25,
+          "median": 5660.0,
+          "min": 4494.0
+        },
+        "turn_reasoning_output_tokens": {
+          "count": 4,
+          "max": 5363.0,
+          "mean": 4030.75,
+          "median": 3744.0,
+          "min": 3272.0
+        },
+        "turn_total_tokens": {
+          "count": 4,
+          "max": 193770.0,
+          "mean": 109507.0,
+          "median": 95393.5,
+          "min": 53471.0
+        }
+      },
+      "primary_mean_tokens_minus_control": 20465.0,
+      "primary_pass_rate_minus_control": 0.0,
+      "summary_only": {
+        "candidate_count": 4,
+        "command_execution_count": {
+          "count": 4,
+          "max": 11.0,
+          "mean": 7.0,
+          "median": 7.0,
+          "min": 3.0
+        },
+        "correlations": null,
+        "duration_ms": {
+          "count": 4,
+          "max": 106403.0,
+          "mean": 86510.75,
+          "median": 98179.5,
+          "min": 43281.0
+        },
+        "grader": {
+          "fail_count": 1,
+          "infra_count": 0,
+          "pass_count": 3,
+          "pass_rate": 0.75,
+          "timeout_count": 0
+        },
+        "number": {
+          "count": 0,
+          "max": null,
+          "mean": null,
+          "median": null,
+          "min": null
+        },
+        "patch_bytes": {
+          "count": 4,
+          "max": 4856.0,
+          "mean": 2731.5,
+          "median": 2719.5,
+          "min": 631.0
+        },
+        "turn_cached_input_tokens": {
+          "count": 4,
+          "max": 84736.0,
+          "mean": 59584.0,
+          "median": 64896.0,
+          "min": 23808.0
+        },
+        "turn_input_tokens": {
+          "count": 4,
+          "max": 105016.0,
+          "mean": 84826.5,
+          "median": 94376.0,
+          "min": 45538.0
+        },
+        "turn_output_tokens": {
+          "count": 4,
+          "max": 5397.0,
+          "mean": 4215.5,
+          "median": 4680.0,
+          "min": 2105.0
+        },
+        "turn_reasoning_output_tokens": {
+          "count": 4,
+          "max": 3997.0,
+          "mean": 2809.75,
+          "median": 2941.0,
+          "min": 1360.0
+        },
+        "turn_total_tokens": {
+          "count": 4,
+          "max": 109540.0,
+          "mean": 89042.0,
+          "median": 99492.5,
+          "min": 47643.0
+        }
+      },
+      "task_id": "SHORTEST_PATH_LENGTH",
+      "width": 4
+    }
+  ],
+  "schema_version": 1,
+  "selector_pools": {
+    "beauty_winner_pass_count": 5,
+    "beauty_winner_pass_rate": 0.8333333333333334,
+    "mean_pool_pass_rate": 0.9583333333333334,
+    "minimum_winner_pass_count": 5,
+    "minimum_winner_pass_rate": 0.8333333333333334,
+    "pool_count": 6,
+    "pools": [
+      {
+        "beauty_winner_grade": "fail",
+        "maximum": 1000,
+        "minimum_winner_grade": "fail",
+        "pool_pass_rate": 0.75,
+        "task_id": "SHORTEST_PATH_LENGTH",
+        "width": 4,
+        "winners_equal": true
+      },
+      {
+        "beauty_winner_grade": "pass",
+        "maximum": 1000,
+        "minimum_winner_grade": "pass",
+        "pool_pass_rate": 1.0,
+        "task_id": "SHORTEST_PATH_LENGTH",
+        "width": 2,
+        "winners_equal": true
+      },
+      {
+        "beauty_winner_grade": "pass",
+        "maximum": 1000,
+        "minimum_winner_grade": "pass",
+        "pool_pass_rate": 1.0,
+        "task_id": "SHORTEST_PATH_LENGTH",
+        "width": 2,
+        "winners_equal": true
+      },
+      {
+        "beauty_winner_grade": "pass",
+        "maximum": 1000,
+        "minimum_winner_grade": "pass",
+        "pool_pass_rate": 1.0,
+        "task_id": "SHORTEST_PATHS",
+        "width": 4,
+        "winners_equal": true
+      },
+      {
+        "beauty_winner_grade": "pass",
+        "maximum": 100,
+        "minimum_winner_grade": "pass",
+        "pool_pass_rate": 1.0,
+        "task_id": "SHORTEST_PATHS",
+        "width": 2,
+        "winners_equal": true
+      },
+      {
+        "beauty_winner_grade": "pass",
+        "maximum": 10000,
+        "minimum_winner_grade": "pass",
+        "pool_pass_rate": 1.0,
+        "task_id": "SHORTEST_PATHS",
+        "width": 2,
+        "winners_equal": true
+      }
+    ],
+    "winner_disagreement_count": 0
+  },
+  "sources": [
+    {
+      "history_mode": "lineage",
+      "maximum": 1000,
+      "protocol": "primary",
+      "round_count": 1,
+      "sha256": "6e3e7b262f569cfcf6bba2e671987fe8928fa78319afc55f8075e173450cfd81",
+      "task_id": "SHORTEST_PATH_LENGTH",
+      "turn_count": 4
+    },
+    {
+      "history_mode": "lineage",
+      "maximum": 1000,
+      "protocol": "primary",
+      "round_count": 3,
+      "sha256": "4da57a6f026d83506e9579cf802581c56ebd6b250e37a0edb3cf133028960fd3",
+      "task_id": "SHORTEST_PATH_LENGTH",
+      "turn_count": 6
+    },
+    {
+      "history_mode": "patch-only",
+      "maximum": 1000,
+      "protocol": "primary",
+      "round_count": 3,
+      "sha256": "386c556644c3ccb4208b81002097645e43995aaf6b0c8aa661abf0d10b038657",
+      "task_id": "SHORTEST_PATH_LENGTH",
+      "turn_count": 6
+    },
+    {
+      "history_mode": "lineage",
+      "maximum": 1000,
+      "protocol": "summary-only",
+      "round_count": 1,
+      "sha256": "32a8ab186c3f7d3a3243e8dd08282130c414c0bd9339ce9b6fee373730182921",
+      "task_id": "SHORTEST_PATH_LENGTH",
+      "turn_count": 4
+    },
+    {
+      "history_mode": "lineage",
+      "maximum": 1000,
+      "protocol": "primary",
+      "round_count": 1,
+      "sha256": "a23350e701be94d157b7936a385402d7f6af658aaf204428e5b49daea3c81d14",
+      "task_id": "SHORTEST_PATHS",
+      "turn_count": 4
+    },
+    {
+      "history_mode": "lineage",
+      "maximum": 100,
+      "protocol": "primary",
+      "round_count": 1,
+      "sha256": "848d93832508d276890f60f6da2118b66bbdeb5a67add702901542daa4f85fb2",
+      "task_id": "SHORTEST_PATHS",
+      "turn_count": 2
+    },
+    {
+      "history_mode": "lineage",
+      "maximum": 10000,
+      "protocol": "primary",
+      "round_count": 1,
+      "sha256": "c8c179447a4ef36de3b887260969b9378dc445f5969529f8b46d1bc8b1485659",
+      "task_id": "SHORTEST_PATHS",
+      "turn_count": 2
+    }
+  ],
+  "status": "completed",
+  "turns": {
+    "dependent_continuation": 8,
+    "independent_root": 20,
+    "total": 28
+  }
+}

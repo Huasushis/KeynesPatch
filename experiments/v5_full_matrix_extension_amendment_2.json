@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "experiment": "keynespatch-v5-full-matrix-extension-amendment-2",
+  "parent": "experiments/v5_full_matrix_extension_amendment_1.json",
+  "parent_sha256": "2dabe27b2595398a7c46eefc5850f1d1d8288b8f7bd51333cca860ca43161936",
+  "status": "frozen-before-fallback-preparation-or-new-model-generation",
+  "frozen_on": "2026-08-24",
+  "materialized_replacement_results": [
+    {
+      "task_id": "astropy__astropy-14182",
+      "eligible": false,
+      "gate": "answer-free exact-content preparation",
+      "reason": "Official evaluation image HEAD differs from the dataset base in file content."
+    },
+    {
+      "task_id": "astropy__astropy-7746",
+      "eligible": false,
+      "gate": "regular-file worktree export",
+      "gitlink_count": 1,
+      "reason": "The frozen exporter does not flatten or fetch gitlinks."
+    },
+    {
+      "task_id": "sphinx-doc__sphinx-8713",
+      "eligible": false,
+      "gate": "answer-free exact-content preparation",
+      "reason": "Official evaluation image HEAD differs from the dataset base in file content."
+    }
+  ],
+  "fallback_rule": {
+    "reason": "All candidates allowed by amendment 1 failed answer-free infrastructure gates; retain the originally allocated SymPy repository stratum and the target of eight task instances.",
+    "candidate_set": "Official SymPy SWE-bench Lite evaluation images cached locally before this amendment, excluding sympy__sympy-11870 and every task with any prior V5 model run.",
+    "ordering": "Ascending numeric suffix of instance_id.",
+    "eligibility": [
+      "answer-free preparation passes exact-content integrity",
+      "base contains only index entry types supported by the worktree exporter",
+      "empty patch receives FAIL from the official grader within 600 seconds"
+    ],
+    "stop": "Use the first eligible task; report every attempted ineligible candidate.",
+    "first_candidate": "sympy__sympy-11897",
+    "problem_statement_used_for_selection": false,
+    "reference_or_test_patch_used_for_selection": false,
+    "candidate_model_outcome_or_number_used_for_selection": false
+  },
+  "replacement_arm_order": [
+    "primary-exact-two-thirds-mean",
+    "primary-minimum",
+    "action-only-random",
+    "self-risk-minimum"
+  ],
+  "all_other_rules_unchanged": true
+}

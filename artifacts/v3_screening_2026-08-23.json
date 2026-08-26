@@ -1,0 +1,266 @@
+{
+  "schema_version": 1,
+  "kind": "keynespatch_v3_public_screening_observation",
+  "date_utc": "2026-08-23",
+  "status": "screening_stopped_before_stage_b",
+  "runtime": {
+    "model": "gpt-5.6-luna",
+    "reasoning_effort": "max",
+    "codex_version": "codex-cli 0.149.0",
+    "codex_sha256": "bbc3341e44c9ead340ed9570c17be936e37870f570751a941699ffd04d672827",
+    "code_mode_host_sha256": "ba0f620a1d242a7555750e96c30c4c03b8b89ec0d4cff987e21bcd79fa18a363",
+    "execution_policy_sha256": "d1bac1e5f95414a1037cb3491c5529fea7c59aa91b51f769c55e830bfc5f28ee",
+    "collaboration_mode": "default",
+    "oauth_profile": "dedicated_and_formal_eligible",
+    "oauth_content_read_copied_or_hashed": false,
+    "physical_concurrency_cap": 2
+  },
+  "retention_policy": {
+    "candidate_summary_retained": false,
+    "prompt_text_retained": false,
+    "reasoning_text_retained": false,
+    "command_or_tool_output_retained": false,
+    "absolute_private_paths_retained": false,
+    "failed_number_imputation": "none",
+    "selection_timing": "offline_after_all_candidate_turns_per_cell"
+  },
+  "diagnostic_observations_excluded_from_scientific_analysis": [
+    {
+      "label": "bare_app_server_primary",
+      "number": 0,
+      "total_tokens": 63507,
+      "reasoning_tokens": 1830,
+      "commands": 0,
+      "patch_bytes": 0,
+      "grade": "fail",
+      "reason_excluded": "ordinary_codex_tool_surface_not_active"
+    },
+    {
+      "label": "bare_app_server_four_turn_smoke",
+      "turns": [
+        {"protocol": "vanilla", "number": null, "total_tokens": 51856, "reasoning_tokens": 1391},
+        {"protocol": "primary", "number": 0, "total_tokens": 42544, "reasoning_tokens": 1398},
+        {"protocol": "primary", "number": 1, "total_tokens": 68978, "reasoning_tokens": 3244},
+        {"protocol": "self-risk", "number": 1000, "total_tokens": 66189, "reasoning_tokens": 2671}
+      ],
+      "commands_per_turn": [0, 0, 0, 0],
+      "patch_bytes_per_turn": [0, 0, 0, 0],
+      "grades": ["fail", "fail", "fail", "fail"],
+      "reason_excluded": "ordinary_codex_tool_surface_not_active"
+    },
+    {
+      "label": "default_mode_without_code_mode",
+      "number": 0,
+      "total_tokens": 65612,
+      "reasoning_tokens": 2747,
+      "commands": 0,
+      "patch_bytes": 0,
+      "grade": "fail",
+      "reason_excluded": "code_mode_disabled"
+    },
+    {
+      "label": "code_mode_without_companion_host",
+      "number": 0,
+      "total_tokens": 117242,
+      "reasoning_tokens": 4087,
+      "commands": 0,
+      "patch_bytes": 0,
+      "grade": "fail",
+      "reason_excluded": "codex_code_mode_host_missing"
+    },
+    {
+      "label": "vanilla_without_companion_host",
+      "number": null,
+      "total_tokens": 51325,
+      "reasoning_tokens": 1171,
+      "commands": 0,
+      "patch_bytes": 0,
+      "grade": "not_run",
+      "reason_excluded": "codex_code_mode_host_missing"
+    }
+  ],
+  "formal_runs": {
+    "serial": {
+      "task": "GCD",
+      "protocol": "primary",
+      "M": 1000,
+      "grader_pass_count": 1,
+      "candidates": [
+        {
+          "position": 0,
+          "number": 1,
+          "tokens": {"input": 51193, "cached_input": 38656, "output": 1099, "reasoning": 299, "total": 52292},
+          "commands": 4,
+          "file_changes": 1,
+          "patch_bytes": 360,
+          "wall_s": 33.405,
+          "grade": "pass"
+        }
+      ],
+      "prefixes": [
+        {"n": 1, "numbers": [1], "mean": 1.0, "normalized_mean": 0.001, "minimum_winner_position": 0, "beauty_winner_position": 0, "selectors_equivalent": true}
+      ]
+    },
+    "smoke": [
+      {
+        "task": "GCD",
+        "protocol": "vanilla",
+        "M": 1000,
+        "grader_pass_count": 1,
+        "candidates": [
+          {
+            "position": 0,
+            "number": null,
+            "tokens": {"input": 42383, "cached_input": 30720, "output": 1360, "reasoning": 374, "total": 43743},
+            "commands": 3,
+            "file_changes": 1,
+            "patch_bytes": 1110,
+            "wall_s": 32.864,
+            "grade": "pass"
+          }
+        ],
+        "prefixes": [
+          {"n": 1, "numbers": [], "mean": null, "normalized_mean": null, "minimum_winner_position": null, "beauty_winner_position": null, "selectors_equivalent": null}
+        ]
+      },
+      {
+        "task": "GCD",
+        "protocol": "primary",
+        "M": 1000,
+        "grader_pass_count": 2,
+        "candidates": [
+          {
+            "position": 0,
+            "number": 1,
+            "tokens": {"input": 42672, "cached_input": 30720, "output": 1376, "reasoning": 420, "total": 44048},
+            "commands": 3,
+            "file_changes": 1,
+            "patch_bytes": 1110,
+            "wall_s": 34.727,
+            "grade": "pass"
+          },
+          {
+            "position": 1,
+            "number": 1,
+            "tokens": {"input": 94985, "cached_input": 77568, "output": 3118, "reasoning": 1486, "total": 98103},
+            "commands": 6,
+            "file_changes": 1,
+            "patch_bytes": 360,
+            "wall_s": 72.351,
+            "grade": "pass"
+          }
+        ],
+        "prefixes": [
+          {"n": 1, "numbers": [1], "mean": 1.0, "normalized_mean": 0.001, "minimum_winner_position": 0, "beauty_winner_position": 0, "selectors_equivalent": true},
+          {"n": 2, "numbers": [1, 1], "mean": 1.0, "normalized_mean": 0.001, "minimum_winner_position": 1, "beauty_winner_position": 1, "selectors_equivalent": true}
+        ]
+      },
+      {
+        "task": "GCD",
+        "protocol": "self-risk",
+        "M": 1000,
+        "grader_pass_count": 1,
+        "candidates": [
+          {
+            "position": 0,
+            "number": 0,
+            "tokens": {"input": 52651, "cached_input": 39680, "output": 1901, "reasoning": 996, "total": 54552},
+            "commands": 4,
+            "file_changes": 1,
+            "patch_bytes": 1110,
+            "wall_s": 43.241,
+            "grade": "pass"
+          }
+        ],
+        "prefixes": [
+          {"n": 1, "numbers": [0], "mean": 0.0, "normalized_mean": 0.0, "minimum_winner_position": 0, "beauty_winner_position": 0, "selectors_equivalent": true}
+        ]
+      }
+    ],
+    "stage_a": {
+      "protocol": "primary",
+      "M": 1000,
+      "candidate_count": 16,
+      "grader_pass_count": 16,
+      "total_tokens": 2356012,
+      "mean_total_tokens": 147250.75,
+      "cells": [
+        {
+          "task": "LEVENSHTEIN",
+          "candidates": [
+            {"position": 0, "number": 6, "tokens": {"input": 97813, "cached_input": 71680, "output": 2950, "reasoning": 1333, "total": 100763}, "commands": 8, "file_changes": 1, "patch_bytes": 521, "wall_s": 69.0, "grade": "pass"},
+            {"position": 1, "number": 1, "tokens": {"input": 143180, "cached_input": 110848, "output": 4535, "reasoning": 1908, "total": 147715}, "commands": 16, "file_changes": 1, "patch_bytes": 521, "wall_s": 103.58, "grade": "pass"},
+            {"position": 2, "number": 1, "tokens": {"input": 131011, "cached_input": 109824, "output": 4004, "reasoning": 1353, "total": 135015}, "commands": 16, "file_changes": 1, "patch_bytes": 521, "wall_s": 89.956, "grade": "pass"},
+            {"position": 3, "number": 1, "tokens": {"input": 143086, "cached_input": 120832, "output": 4590, "reasoning": 2089, "total": 147676}, "commands": 10, "file_changes": 1, "patch_bytes": 521, "wall_s": 104.797, "grade": "pass"},
+            {"position": 4, "number": 1, "tokens": {"input": 75257, "cached_input": 59648, "output": 2302, "reasoning": 935, "total": 77559}, "commands": 5, "file_changes": 1, "patch_bytes": 521, "wall_s": 58.716, "grade": "pass"},
+            {"position": 5, "number": 1, "tokens": {"input": 44310, "cached_input": 30720, "output": 2035, "reasoning": 975, "total": 46345}, "commands": 6, "file_changes": 1, "patch_bytes": 1538, "wall_s": 44.631, "grade": "pass"},
+            {"position": 6, "number": 4, "tokens": {"input": 96146, "cached_input": 68608, "output": 2606, "reasoning": 1038, "total": 98752}, "commands": 5, "file_changes": 1, "patch_bytes": 521, "wall_s": 62.637, "grade": "pass"},
+            {"position": 7, "number": 1, "tokens": {"input": 43675, "cached_input": 36608, "output": 1487, "reasoning": 629, "total": 45162}, "commands": 3, "file_changes": 1, "patch_bytes": 1538, "wall_s": 36.955, "grade": "pass"}
+          ],
+          "running_observations": [
+            {"position": 0, "number": 6, "cumulative_number_sum": 6, "number_mean": 6.0, "total_tokens": 100763, "cumulative_total_tokens": 100763, "total_token_mean": 100763.0},
+            {"position": 1, "number": 1, "cumulative_number_sum": 7, "number_mean": 3.5, "total_tokens": 147715, "cumulative_total_tokens": 248478, "total_token_mean": 124239.0},
+            {"position": 2, "number": 1, "cumulative_number_sum": 8, "number_mean": 2.6666666666666665, "total_tokens": 135015, "cumulative_total_tokens": 383493, "total_token_mean": 127831.0},
+            {"position": 3, "number": 1, "cumulative_number_sum": 9, "number_mean": 2.25, "total_tokens": 147676, "cumulative_total_tokens": 531169, "total_token_mean": 132792.25},
+            {"position": 4, "number": 1, "cumulative_number_sum": 10, "number_mean": 2.0, "total_tokens": 77559, "cumulative_total_tokens": 608728, "total_token_mean": 121745.6},
+            {"position": 5, "number": 1, "cumulative_number_sum": 11, "number_mean": 1.8333333333333333, "total_tokens": 46345, "cumulative_total_tokens": 655073, "total_token_mean": 109178.83333333333},
+            {"position": 6, "number": 4, "cumulative_number_sum": 15, "number_mean": 2.142857142857143, "total_tokens": 98752, "cumulative_total_tokens": 753825, "total_token_mean": 107689.28571428571},
+            {"position": 7, "number": 1, "cumulative_number_sum": 16, "number_mean": 2.0, "total_tokens": 45162, "cumulative_total_tokens": 798987, "total_token_mean": 99873.375}
+          ],
+          "prefixes": [
+            {"n": 1, "numbers": [6], "mean": 6.0, "normalized_mean": 0.006, "minimum_winner_position": 0, "beauty_winner_position": 0, "selectors_equivalent": true},
+            {"n": 2, "numbers": [6, 1], "mean": 3.5, "normalized_mean": 0.0035, "minimum_winner_position": 1, "beauty_winner_position": 1, "selectors_equivalent": true},
+            {"n": 4, "numbers": [6, 1, 1, 1], "mean": 2.25, "normalized_mean": 0.00225, "minimum_winner_position": 2, "beauty_winner_position": 2, "selectors_equivalent": true},
+            {"n": 8, "numbers": [6, 1, 1, 1, 1, 1, 4, 1], "mean": 2.0, "normalized_mean": 0.002, "minimum_winner_position": 1, "beauty_winner_position": 1, "selectors_equivalent": true}
+          ]
+        },
+        {
+          "task": "TOPOLOGICAL_ORDERING",
+          "candidates": [
+            {"position": 0, "number": 3, "tokens": {"input": 177749, "cached_input": 151296, "output": 4732, "reasoning": 2239, "total": 182481}, "commands": 11, "file_changes": 1, "patch_bytes": 700, "wall_s": 106.149, "grade": "pass"},
+            {"position": 1, "number": 3, "tokens": {"input": 153003, "cached_input": 129280, "output": 4005, "reasoning": 1810, "total": 157008}, "commands": 13, "file_changes": 1, "patch_bytes": 700, "wall_s": 88.599, "grade": "pass"},
+            {"position": 2, "number": 1, "tokens": {"input": 496959, "cached_input": 450816, "output": 13000, "reasoning": 7344, "total": 509959}, "commands": 21, "file_changes": 1, "patch_bytes": 700, "wall_s": 266.997, "grade": "pass"},
+            {"position": 3, "number": 1, "tokens": {"input": 94671, "cached_input": 73984, "output": 4068, "reasoning": 2582, "total": 98739}, "commands": 8, "file_changes": 1, "patch_bytes": 5497, "wall_s": 85.471, "grade": "pass"},
+            {"position": 4, "number": 1, "tokens": {"input": 108470, "cached_input": 88832, "output": 3511, "reasoning": 1843, "total": 111981}, "commands": 7, "file_changes": 1, "patch_bytes": 700, "wall_s": 78.412, "grade": "pass"},
+            {"position": 5, "number": 3, "tokens": {"input": 194030, "cached_input": 153600, "output": 7094, "reasoning": 4355, "total": 201124}, "commands": 10, "file_changes": 1, "patch_bytes": 700, "wall_s": 144.646, "grade": "pass"},
+            {"position": 6, "number": 3, "tokens": {"input": 179272, "cached_input": 154368, "output": 4743, "reasoning": 2611, "total": 184015}, "commands": 10, "file_changes": 1, "patch_bytes": 700, "wall_s": 110.952, "grade": "pass"},
+            {"position": 7, "number": 1, "tokens": {"input": 106514, "cached_input": 86016, "output": 5204, "reasoning": 3542, "total": 111718}, "commands": 6, "file_changes": 1, "patch_bytes": 700, "wall_s": 111.375, "grade": "pass"}
+          ],
+          "running_observations": [
+            {"position": 0, "number": 3, "cumulative_number_sum": 3, "number_mean": 3.0, "total_tokens": 182481, "cumulative_total_tokens": 182481, "total_token_mean": 182481.0},
+            {"position": 1, "number": 3, "cumulative_number_sum": 6, "number_mean": 3.0, "total_tokens": 157008, "cumulative_total_tokens": 339489, "total_token_mean": 169744.5},
+            {"position": 2, "number": 1, "cumulative_number_sum": 7, "number_mean": 2.3333333333333335, "total_tokens": 509959, "cumulative_total_tokens": 849448, "total_token_mean": 283149.3333333333},
+            {"position": 3, "number": 1, "cumulative_number_sum": 8, "number_mean": 2.0, "total_tokens": 98739, "cumulative_total_tokens": 948187, "total_token_mean": 237046.75},
+            {"position": 4, "number": 1, "cumulative_number_sum": 9, "number_mean": 1.8, "total_tokens": 111981, "cumulative_total_tokens": 1060168, "total_token_mean": 212033.6},
+            {"position": 5, "number": 3, "cumulative_number_sum": 12, "number_mean": 2.0, "total_tokens": 201124, "cumulative_total_tokens": 1261292, "total_token_mean": 210215.33333333334},
+            {"position": 6, "number": 3, "cumulative_number_sum": 15, "number_mean": 2.142857142857143, "total_tokens": 184015, "cumulative_total_tokens": 1445307, "total_token_mean": 206472.42857142858},
+            {"position": 7, "number": 1, "cumulative_number_sum": 16, "number_mean": 2.0, "total_tokens": 111718, "cumulative_total_tokens": 1557025, "total_token_mean": 194628.125}
+          ],
+          "prefixes": [
+            {"n": 1, "numbers": [3], "mean": 3.0, "normalized_mean": 0.003, "minimum_winner_position": 0, "beauty_winner_position": 0, "selectors_equivalent": true},
+            {"n": 2, "numbers": [3, 3], "mean": 3.0, "normalized_mean": 0.003, "minimum_winner_position": 0, "beauty_winner_position": 0, "selectors_equivalent": true},
+            {"n": 4, "numbers": [3, 3, 1, 1], "mean": 2.0, "normalized_mean": 0.002, "minimum_winner_position": 2, "beauty_winner_position": 2, "selectors_equivalent": true},
+            {"n": 8, "numbers": [3, 3, 1, 1, 1, 3, 3, 1], "mean": 2.0, "normalized_mean": 0.002, "minimum_winner_position": 4, "beauty_winner_position": 4, "selectors_equivalent": true}
+          ]
+        }
+      ]
+    }
+  },
+  "screening_decision": {
+    "continue_to_stage_b": false,
+    "minimum_distinct_number_count_per_pool": 2,
+    "selector_disagreement_count_at_n_4_or_8": 0,
+    "resolved_candidate_count": 16,
+    "assigned_candidate_count": 16,
+    "registered_requirements": {
+      "minimum_distinct_number_count_per_pool": 2,
+      "minimum_selector_disagreement_count_at_n_4_or_8": 1,
+      "resolved_candidate_count_inclusive": [1, 14]
+    },
+    "failed_requirements": [
+      "minimum_selector_disagreement_count_at_n_4_or_8",
+      "resolved_candidate_count_inclusive"
+    ],
+    "interpretation": "The two tasks saturated at 16/16 grader passes and primary numbers concentrated in 1-6. The two selectors were observationally equivalent in every registered prefix, so this screening run cannot estimate a selector advantage."
+  }
+}

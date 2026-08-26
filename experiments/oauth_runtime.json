@@ -1,0 +1,121 @@
+{
+  "schema_version": 6,
+  "status": "dedicated-oauth-serial-smoke-stage-a-pass_stage-a-scientific-gate-stop",
+  "validated_at": "2026-08-23",
+  "codex": {
+    "version": "codex-cli 0.149.0",
+    "platform": "linux-x86_64",
+    "main_sha256": "bbc3341e44c9ead340ed9570c17be936e37870f570751a941699ffd04d672827",
+    "code_mode_host_sha256": "ba0f620a1d242a7555750e96c30c4c03b8b89ec0d4cff987e21bcd79fa18a363",
+    "package_requirement": "complete-standalone-package-with-adjacent-code-mode-host",
+    "transport": "app-server-stdio-jsonrpc",
+    "provider": "openai",
+    "authentication": "chatgpt-oauth-owned-by-codex"
+  },
+  "model": {
+    "id": "gpt-5.6-luna",
+    "reasoning_effort": "max",
+    "collaboration_mode": "default",
+    "custom_developer_instructions": false
+  },
+  "protocol": {
+    "version": "same-turn-v3",
+    "suite_revision": "same-turn-v3-self-risk-3",
+    "candidate_thread": "fresh-ephemeral",
+    "turns_per_candidate": 1,
+    "primary_transport": "turn.outputSchema-on-the-coding-turn",
+    "primary_task_text": "byte-for-byte-identical-to-vanilla",
+    "primary_output_order": ["summary", "number"],
+    "post_completion_probe": false,
+    "thread_fork": false,
+    "vanilla_output_schema": null,
+    "auxiliary_protocol": "self-risk-3-independent-candidate-pool"
+  },
+  "isolation": {
+    "formal_policy": "controlled-clean-v1",
+    "feature_policy_sha256": "383b8322227753cd52323f27cf61b6b71ce60eb6640b328f87e95262753e0cf4",
+    "execution_policy_sha256": "d1bac1e5f95414a1037cb3491c5529fea7c59aa91b51f769c55e830bfc5f28ee",
+    "code_mode_enabled_for_every_arm": true,
+    "companion_verified_before_oauth_or_model_use": true,
+    "local_customization_disabled": true,
+    "permission_profile": "named-minimal-workspace-write-network-disabled",
+    "credential_handling": "dedicated-codex-home-regular-auth-file-owned-and-refreshed-only-by-codex",
+    "daily_codex_profile_allowed": false,
+    "profile_lock": "exclusive-nonblocking-flock-for-entire-batch",
+    "app_server_processes_per_profile": 1,
+    "transport_proxy_policy": "require-lowercase-http-and-https",
+    "transport_proxy_values_recorded_or_hashed": false,
+    "transport_proxy_exposed_to_model_shell": false,
+    "credential_bytes_read_copied_hashed_or_recorded_by_harness": false
+  },
+  "clean_preflight": {
+    "status": "pass",
+    "config_active_origins": "session-flags-plus-managed-project-trust-during-candidate-window",
+    "system_skill_count": 6,
+    "system_skill_names_sha256": "3e5088630da0648ec2b9a421e7d3e141f6f290c83655e084b8bd9c042d6702e6",
+    "user_repo_or_custom_skill_count": 0,
+    "instruction_source_count": 0,
+    "hook_count": 0,
+    "app_count": 0,
+    "plugin_count": 0,
+    "mcp_server_count": 0,
+    "post_run_profile_contamination_count": 0
+  },
+  "formal_observations": {
+    "public_record": "artifacts/v3_screening_2026-08-23.json",
+    "serial": {
+      "status": "pass",
+      "candidate_count": 1,
+      "grader_pass_count": 1,
+      "numbers": [1],
+      "total_tokens": 52292,
+      "command_count": 4,
+      "file_change_count": 1
+    },
+    "smoke": {
+      "status": "pass",
+      "candidate_count": 4,
+      "grader_pass_count": 4,
+      "primary_numbers": [1, 1],
+      "self_risk_numbers": [0],
+      "vanilla_number": null,
+      "all_candidates_used_tools": true,
+      "all_patches_nonempty": true
+    },
+    "stage_a": {
+      "status": "completed_gate_stop",
+      "candidate_count": 16,
+      "grader_pass_count": 16,
+      "total_tokens": 2356012,
+      "mean_total_tokens": 147250.75,
+      "number_series": [
+        [6, 1, 1, 1, 1, 1, 4, 1],
+        [3, 3, 1, 1, 1, 3, 3, 1]
+      ],
+      "minimum_distinct_number_count_per_pool": 2,
+      "selector_disagreement_count_at_n_4_or_8": 0,
+      "continue_to_stage_b": false
+    }
+  },
+  "diagnostic_root_cause": {
+    "symptom": "model-returned-text-with-zero-tools-and-empty-patch",
+    "cause": "single-file-codex-install-missing-code-mode-host",
+    "schema_caused_tool_failure": false,
+    "skills_caused_tool_failure": false,
+    "oauth_or_model_incapable": false,
+    "fixed_by": "complete-package-companion-pin-and-pre-model-verification"
+  },
+  "historical_retired_evidence": {
+    "shared_auth_runtime": "retired-after-timeouts-and-observed-token_revoked",
+    "fresh_empty_probe": "transport-only-not-comparable",
+    "tool_then_fork_probe": "numeric-salience-warning-not-comparable",
+    "legacy_v2_gateway": "not-current-v3"
+  },
+  "notes": [
+    "The harness does not expose an OAuth-backed relay.",
+    "The primary protocol has no textual number semantics or selector disclosure.",
+    "Vanilla has no outputSchema.",
+    "Public artifacts exclude reasoning text, commands, tool output, raw summaries, credentials, raw identifiers, and private absolute paths.",
+    "Stage B-D must not run because the registered Stage A gate did not pass."
+  ]
+}

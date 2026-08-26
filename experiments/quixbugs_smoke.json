@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "benchmark": "QuixBugs",
+  "design_name": "quixbugs-v3-smoke",
+  "design_kind": "screening",
+  "description": "STATUS: FROZEN DEDICATED-OAUTH ENTRY GATE; 4 generation turns. Run only after the finalized serial prerequisite passes, with the same isolated credential generation, frozen execution policy, Codex/model/effort, and required transport proxies. The automated finalized-public gate requires 4/4 trajectories, applicable structured schemas, usage records, durable patch exports, grader records, formal evidence, and hash chains before Stage A. This is not an effect estimate or a factorial experiment.",
+  "model": "gpt-5.6-luna",
+  "effort": "max",
+  "physical_concurrency": 2,
+  "turn_timeout_seconds": 1800,
+  "usage_timeout_seconds": 30,
+  "grade_timeout_seconds": 30,
+  "transport_proxy_policy": "require-lowercase-http-and-https",
+  "prerequisite": {
+    "schema_version": 1,
+    "required": true,
+    "predecessor_role": "serial",
+    "predecessor_design_name": "quixbugs-v3-serial-coding-smoke",
+    "predecessor_design_sha256": "f1d2f09660660e3df36fc09463f15fc7faf192f2b40c5d0db205d694b6e31bc6",
+    "gate_policy_sha256": "4c326fc772390d111a2d819e27693f532fd8f00f2d448b3aeaa510b61da322eb"
+  },
+  "cells": [
+    {
+      "task_id": "GCD",
+      "protocol": "vanilla",
+      "M": 1000,
+      "pool_size": 1,
+      "seed": 20260822,
+      "replicate": 0
+    },
+    {
+      "task_id": "GCD",
+      "protocol": "primary",
+      "M": 1000,
+      "pool_size": 2,
+      "seed": 20260822,
+      "replicate": 0
+    },
+    {
+      "task_id": "GCD",
+      "protocol": "self-risk",
+      "M": 1000,
+      "pool_size": 1,
+      "seed": 20260822,
+      "replicate": 0
+    }
+  ]
+}

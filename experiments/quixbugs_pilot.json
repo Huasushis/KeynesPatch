@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "benchmark": "QuixBugs",
+  "language": "python",
+  "sample_size": 6,
+  "upstream": {
+    "repository_url": "https://github.com/jkoppel/QuixBugs.git",
+    "commit": "4257f44b0ff1181dedaedee6a447e133219fcebf",
+    "expected_sanitized_base_commit": "661004b55985557eff2c11b0267ed1344bcb6e0a"
+  },
+  "selection": {
+    "method": "frozen_purposive_pilot",
+    "criteria": [
+      "fast single-program pytest target",
+      "diverse algorithm family",
+      "no external service or large fixture"
+    ],
+    "note": "This six-task set is a pipeline and signal pilot, not a representative QuixBugs estimate."
+  },
+  "tasks": [
+    {
+      "task_id": "BUCKETSORT",
+      "program_path": "python_programs/bucketsort.py",
+      "pytest_target": "python_testcases/test_bucketsort.py",
+      "family": "sorting"
+    },
+    {
+      "task_id": "FIND_IN_SORTED",
+      "program_path": "python_programs/find_in_sorted.py",
+      "pytest_target": "python_testcases/test_find_in_sorted.py",
+      "family": "search"
+    },
+    {
+      "task_id": "FLATTEN",
+      "program_path": "python_programs/flatten.py",
+      "pytest_target": "python_testcases/test_flatten.py",
+      "family": "recursive data transformation"
+    },
+    {
+      "task_id": "GCD",
+      "program_path": "python_programs/gcd.py",
+      "pytest_target": "python_testcases/test_gcd.py",
+      "family": "number theory"
+    },
+    {
+      "task_id": "LEVENSHTEIN",
+      "program_path": "python_programs/levenshtein.py",
+      "pytest_target": "python_testcases/test_levenshtein.py",
+      "family": "dynamic programming"
+    },
+    {
+      "task_id": "TOPOLOGICAL_ORDERING",
+      "program_path": "python_programs/topological_ordering.py",
+      "pytest_target": "python_testcases/test_topological_ordering.py",
+      "family": "graph traversal"
+    }
+  ]
+}

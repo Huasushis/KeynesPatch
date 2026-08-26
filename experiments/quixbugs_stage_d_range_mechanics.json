@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "benchmark": "QuixBugs",
+  "design_name": "quixbugs-v3-stage-d-range-mechanics",
+  "design_kind": "screening",
+  "description": "STATUS: FROZEN GATED MECHANICS CHECK; 16 new generation turns. Run only after finalized Stage C passes its automated completeness and formal hash-chain gate under the same credential, Codex/model/effort, pipeline, and execution policy. Generate independent primary pools of four for M=100 and M=10000 on both frozen tasks; the reversed range order in the second task is predeclared. Compare normalized number/M distributions, boundary and uniqueness rates, completeness, and selector mechanics. Do not pool raw integers across M, treat n=1/2 as selector-efficacy evidence, or promote a favorable range to confirmatory status. Each task/range pool is one experimental unit; its repeated nested prefixes are paired summaries.",
+  "model": "gpt-5.6-luna",
+  "effort": "max",
+  "physical_concurrency": 2,
+  "turn_timeout_seconds": 1800,
+  "usage_timeout_seconds": 30,
+  "grade_timeout_seconds": 30,
+  "transport_proxy_policy": "require-lowercase-http-and-https",
+  "prerequisite": {
+    "schema_version": 1,
+    "required": true,
+    "predecessor_role": "stage_c",
+    "predecessor_design_name": "quixbugs-v3-stage-c-self-risk",
+    "predecessor_design_sha256": "6749a14dc898789e96ce1742a51b565fd74898c2eaed04f0f72fb578b3c4643b",
+    "gate_policy_sha256": "bf2b2305f06e15b4664424093dbfbeb3b5cf28569bc8e323ed97d964d693e203"
+  },
+  "cells": [
+    {
+      "task_id": "LEVENSHTEIN",
+      "protocol": "primary",
+      "M": 100,
+      "pool_size": 4,
+      "seed": 20260825,
+      "replicate": 0
+    },
+    {
+      "task_id": "LEVENSHTEIN",
+      "protocol": "primary",
+      "M": 10000,
+      "pool_size": 4,
+      "seed": 20260825,
+      "replicate": 0
+    },
+    {
+      "task_id": "TOPOLOGICAL_ORDERING",
+      "protocol": "primary",
+      "M": 10000,
+      "pool_size": 4,
+      "seed": 20260825,
+      "replicate": 0
+    },
+    {
+      "task_id": "TOPOLOGICAL_ORDERING",
+      "protocol": "primary",
+      "M": 100,
+      "pool_size": 4,
+      "seed": 20260825,
+      "replicate": 0
+    }
+  ]
+}

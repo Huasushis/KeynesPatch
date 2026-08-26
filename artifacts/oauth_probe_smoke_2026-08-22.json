@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "evidence_class": "historical_retired_oauth_probe",
+  "comparable_to_same_turn_v3": false,
+  "created_at": "2026-08-22T15:05:55.253432+00:00",
+  "model": "gpt-5.6-luna",
+  "reasoning_effort": "max",
+  "protocol": "probe-1",
+  "context": "four-fresh-empty-threads-transport-only",
+  "prompt_sha256": "25fc22feaa29b5f7efc358660fd6a2832d41a9f829e0b0fd2cb0728072cf828b",
+  "history": {
+    "policy": "fresh-ephemeral-thread-single-turn",
+    "prior_number_turns_per_candidate": 0
+  },
+  "numbers": [0, 0, 0, 0],
+  "number_mean": 0.0,
+  "number_population_variance": 0,
+  "number_range": 0,
+  "number_unique_ratio": 0.25,
+  "two_thirds_mean": 0.0,
+  "rounded_target": 0,
+  "minimum_ties": [0, 1, 2, 3],
+  "beauty_ties": [0, 1, 2, 3],
+  "tie_seed": 42,
+  "minimum_winner": 0,
+  "beauty_winner": 0,
+  "selectors_disagree": false,
+  "usage": {
+    "totalTokens": 39493,
+    "inputTokens": 38692,
+    "cachedInputTokens": 0,
+    "outputTokens": 801,
+    "reasoningOutputTokens": 685
+  },
+  "candidates": [
+    {
+      "number": 0,
+      "wall_s": 9.561,
+      "duration_ms": 7259,
+      "totalTokens": 9803,
+      "inputTokens": 9673,
+      "outputTokens": 130,
+      "reasoningOutputTokens": 98
+    },
+    {
+      "number": 0,
+      "wall_s": 10.812,
+      "duration_ms": 8537,
+      "totalTokens": 9902,
+      "inputTokens": 9673,
+      "outputTokens": 229,
+      "reasoningOutputTokens": 201
+    },
+    {
+      "number": 0,
+      "wall_s": 9.763,
+      "duration_ms": 7490,
+      "totalTokens": 9849,
+      "inputTokens": 9673,
+      "outputTokens": 176,
+      "reasoningOutputTokens": 148
+    },
+    {
+      "number": 0,
+      "wall_s": 11.575,
+      "duration_ms": 9296,
+      "totalTokens": 9939,
+      "inputTokens": 9673,
+      "outputTokens": 266,
+      "reasoningOutputTokens": 238
+    }
+  ],
+  "result": "transport-pass-behavioral-no-signal"
+}

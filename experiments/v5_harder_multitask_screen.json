@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "experiment": "keynespatch-v5-harder-multitask-screen",
+  "status": "frozen-before-task-preparation",
+  "frozen_on": "2026-08-24",
+  "purpose": "Answer-free cross-repository difficulty screen for ordered-sequence-v2 before any wider selector comparison.",
+  "selection_basis": {
+    "allowed": [
+      "official SWE-bench Lite evaluation image already cached before freezing",
+      "repository diversity",
+      "no previous KeynesPatch candidate run for the instance"
+    ],
+    "forbidden": [
+      "reference patch",
+      "test patch",
+      "generated evaluation script",
+      "candidate outcome",
+      "candidate number"
+    ]
+  },
+  "runtime": {
+    "model": "gpt-5.6-luna",
+    "effort": "max",
+    "codex_version": "codex-cli 0.149.0",
+    "codex_sha256": "bbc3341e44c9ead340ed9570c17be936e37870f570751a941699ffd04d672827",
+    "step_wire_format": "ordered-sequence-v2",
+    "dynamic_tool_schema_sha256": "a1e9a5985f428cad7ae5a30e7112ea86e55bfee9a6b96f2bf45a5e4a4ea2d96f",
+    "history_mode": "fresh-step",
+    "physical_concurrency": 1,
+    "dedicated_oauth_profile": true,
+    "controlled_clean": true
+  },
+  "difficulty_screen": {
+    "protocol": "primary",
+    "policy": "minimum",
+    "width": 1,
+    "maximum": 1000,
+    "max_steps": 10,
+    "grade_timeout_seconds": 600,
+    "require_empty_patch_failure": true,
+    "tasks": [
+      "pytest-dev__pytest-5495",
+      "django__django-15996",
+      "sphinx-doc__sphinx-8713",
+      "pydata__xarray-4248"
+    ]
+  },
+  "expansion_gate": {
+    "minimum_completed_tasks": 3,
+    "require_task_level_pass_fail_heterogeneity": true,
+    "require_at_least_one_task_with_two_distinct_primary_numbers": true,
+    "next_cells_if_passed": [
+      {
+        "selection": "first frozen-order task that fails n=1 after at least one persistent source edit",
+        "protocol": "primary",
+        "policy": "minimum",
+        "width": 4,
+        "maximum": 1000
+      },
+      {
+        "selection": "same task identity, independently generated candidates",
+        "protocol": "primary",
+        "policy": "beauty",
+        "width": 4,
+        "maximum": 1000
+      }
+    ],
+    "stop_without_expansion_if": [
+      "fewer than three task screens complete",
+      "all completed tasks have the same final pass/fail outcome",
+      "every completed task emits one distinct primary value only",
+      "runtime, authentication, cleanup, or grader integrity fails"
+    ]
+  },
+  "claim_policy": {
+    "stage": "exploratory",
+    "independent_unit": "SWE-bench task",
+    "effect_claim": false,
+    "n1_is_not_a_selector_comparison": true
+  }
+}

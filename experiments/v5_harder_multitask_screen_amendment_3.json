@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "experiment": "keynespatch-v5-harder-multitask-screen-amendment-3",
+  "parent": "experiments/v5_harder_multitask_screen_amendment_2.json",
+  "status": "frozen-before-replacement-preparation",
+  "frozen_on": "2026-08-24",
+  "trigger": "astropy__astropy-7746 passed base preparation and the empty-patch negative gate but its base contains a Gitlink unsupported by the frozen worktree exporter; no model turn ran",
+  "continued_frozen_order": {
+    "selected_instance": "django__django-11620",
+    "selection_used_problem_statement": false,
+    "selection_used_reference_or_test_patch": false,
+    "selection_used_candidate_outcome_or_number": false
+  },
+  "cell_inherits_parent_without_change": true,
+  "effect_claim": false
+}

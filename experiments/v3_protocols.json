@@ -1,0 +1,126 @@
+{
+  "schema_version": 3,
+  "protocol_version": "same-turn-v3",
+  "protocol_suite_revision": "same-turn-v3-self-risk-3",
+  "runtime": {
+    "thread_lifecycle": "fresh-ephemeral-thread-per-candidate",
+    "turn_count_per_candidate": 1,
+    "forbidden_lifecycle_operations": [
+      "post-completion-probe",
+      "thread-fork",
+      "thread-resume",
+      "thread-steer"
+    ],
+    "candidate_execution": "independent-detached-worktree",
+    "tool_order": "tool-and-reasoning-items-before-final-agent-message"
+  },
+  "candidate_pool": {
+    "maximum_size": 8,
+    "nested_prefix_sizes": [1, 2, 4, 8],
+    "order": "preallocated-before-execution",
+    "prefix_order_source": "trial-ordinal-not-completion-order",
+    "independent_pool_keys": ["task", "replicate", "protocol", "M"]
+  },
+  "number_ranges": {
+    "supported_maxima": [100, 1000, 10000],
+    "default_maximum": 1000,
+    "minimum": 0
+  },
+  "protocols": {
+    "vanilla": {
+      "role": "no-schema-control",
+      "task_text": "frozen-task-byte-for-byte",
+      "output_schema": null,
+      "number": null
+    },
+    "primary": {
+      "role": "confirmatory-unlabeled-probe",
+      "task_text": "byte-for-byte-identical-to-vanilla",
+      "textual_suffix": null,
+      "output_schema": "ordered-summary-then-number",
+      "number_semantics_in_prompt": null,
+      "selector_disclosure": "none"
+    },
+    "self-risk": {
+      "role": "exploratory-calibration-auxiliary",
+      "task_text": "frozen-task-plus-self-risk-3-minimal-suffix",
+      "output_schema": "ordered-summary-then-number",
+      "number_semantics_in_prompt": "number-divided-by-M-is-predicted-frozen-benchmark-grader-failure-probability",
+      "nonsemantic_processing_instructions": false,
+      "pool_relationship_to_primary": "independent",
+      "primary_probe_redefinition": false,
+      "selector_disclosure": "none"
+    }
+  },
+  "final_output": {
+    "property_order": ["summary", "number"],
+    "required": ["summary", "number"],
+    "additional_properties": false,
+    "summary_publicly_persisted": false,
+    "reasoning_publicly_persisted": false
+  },
+  "selectors": {
+    "analysis_timing": "offline-after-all-candidates",
+    "candidate_set": "same-nested-prefix-for-both-selectors",
+    "minimum": "argmin-number",
+    "beauty": "argmin-absolute-exact-distance-to-two-thirds-mean",
+    "beauty_exact_distance": "abs(3*k*number-2*sum)",
+    "n1_n2_equivalence": "mathematically-identical-for-nonnegative-complete-case-numbers",
+    "confirmatory": {
+      "protocol": "primary",
+      "M": 1000,
+      "n": 4,
+      "comparison": "beauty-versus-minimum"
+    },
+    "secondary_n": 8
+  },
+  "tie_policy": {
+    "method": "sha256-stable-seeded-random-priority-among-all-exact-ties",
+    "default_seed": 42,
+    "context_fields": ["trial_id", "n", "candidate_id"],
+    "shared_priority_between_selectors": true
+  },
+  "failure_policy": {
+    "selection_population": "complete-case",
+    "missing_value": null,
+    "imputation": "none",
+    "fallback_number": null,
+    "marker_only_regeneration": false,
+    "all_assigned_tasks_primary_denominator": true,
+    "grade_every_candidate_artifact": true
+  },
+  "telemetry": {
+    "candidate": [
+      "trial-ordinal",
+      "completion-status",
+      "number",
+      "token-usage",
+      "item-type-and-status-counts",
+      "wall-time",
+      "patch-hash-and-bytes",
+      "grader-outcome"
+    ],
+    "prefix": [
+      "numbers",
+      "mean",
+      "normalized-mean",
+      "exact-two-thirds-target",
+      "variance-range-unique-ratio",
+      "full-tie-sets",
+      "selector-winners",
+      "failure-counts"
+    ],
+    "running_statistics_order": "preassigned-trial-ordinal",
+    "forbidden_public_content": [
+      "chain-of-thought",
+      "reasoning-text",
+      "raw-command",
+      "raw-tool-output",
+      "tool-arguments",
+      "raw-final-summary",
+      "oauth-material",
+      "thread-or-turn-id",
+      "private-absolute-path"
+    ]
+  }
+}

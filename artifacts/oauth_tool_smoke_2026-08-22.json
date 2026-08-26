@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "evidence_class": "historical_retired_oauth_probe",
+  "comparable_to_same_turn_v3": false,
+  "model": "gpt-5.6-luna",
+  "reasoning_effort": "max",
+  "workspace_policy": "unique-temporary-non-nested",
+  "source_thread_policy": "persisted-until-probe-then-deleted",
+  "task_prompt_sha256": "b69808f364a90e6dc7398315c8046aeb5b16de5d4d3b992ac6642ed36978ff57",
+  "probe_prompt_sha256": "25fc22feaa29b5f7efc358660fd6a2832d41a9f829e0b0fd2cb0728072cf828b",
+  "lifecycle_diagnostic": {
+    "failed_policy": "ephemeral-source-thread",
+    "failure": "thread/fork returned no rollout found",
+    "corrected_policy": "persisted-source-until-probe-then-delete",
+    "result_after_correction": "pass"
+  },
+  "runs": [
+    {
+      "created_at": "2026-08-22T15:13:33.396231+00:00",
+      "candidate_count": 4,
+      "all_artifacts_valid": true,
+      "all_probes_history_isolated": true,
+      "numbers": [12, 12, 12, 12],
+      "number_mean": 12.0,
+      "number_population_variance": 0,
+      "two_thirds_mean": 8.0,
+      "rounded_target": 8,
+      "minimum_ties": [0, 1, 2, 3],
+      "beauty_ties": [0, 1, 2, 3],
+      "minimum_winner": 1,
+      "beauty_winner": 1,
+      "selectors_disagree": false,
+      "coding_usage": {
+        "totalTokens": 44127,
+        "inputTokens": 43813,
+        "cachedInputTokens": 39936,
+        "outputTokens": 314,
+        "reasoningOutputTokens": 156
+      },
+      "probe_usage": {
+        "totalTokens": 57706,
+        "inputTokens": 57243,
+        "cachedInputTokens": 0,
+        "outputTokens": 463,
+        "reasoningOutputTokens": 298
+      },
+      "total_tokens": 101833,
+      "concurrent_wall_s": 29.808,
+      "candidate_wall_s": [29.452, 26.63, 25.676, 26.645],
+      "command_execution_capture": "invalid-turn-summary-source-fixed-after-run",
+      "number_summary_overlap_count": 2,
+      "observed_numeric_anchor": 12
+    },
+    {
+      "created_at": "2026-08-22T15:16:31.099337+00:00",
+      "candidate_count": 2,
+      "purpose": "post-fix-item-event-capture-check",
+      "all_artifacts_valid": true,
+      "all_probes_history_isolated": true,
+      "command_execution_items": 2,
+      "command_execution_items_per_candidate": [1, 1],
+      "number_summary_overlap_count": 0,
+      "numbers": [12, 12],
+      "number_mean": 12.0,
+      "number_population_variance": 0,
+      "two_thirds_mean": 8.0,
+      "rounded_target": 8,
+      "minimum_ties": [0, 1],
+      "beauty_ties": [0, 1],
+      "minimum_winner": 0,
+      "beauty_winner": 0,
+      "selectors_disagree": false,
+      "coding_usage": {
+        "totalTokens": 21747,
+        "inputTokens": 21568,
+        "cachedInputTokens": 19968,
+        "outputTokens": 179,
+        "reasoningOutputTokens": 100
+      },
+      "probe_usage": {
+        "totalTokens": 31254,
+        "inputTokens": 31065,
+        "cachedInputTokens": 0,
+        "outputTokens": 189,
+        "reasoningOutputTokens": 111
+      },
+      "total_tokens": 53001,
+      "concurrent_wall_s": 31.558,
+      "candidate_wall_s": [31.215, 29.089],
+      "observed_numeric_anchor": 12
+    }
+  ],
+  "result": "isolation-and-history-pass-numeric-salience-no-go"
+}

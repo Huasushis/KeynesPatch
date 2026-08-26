@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "benchmark": "QuixBugs",
+  "language": "python",
+  "sample_size": 6,
+  "upstream": {
+    "repository_url": "https://github.com/jkoppel/QuixBugs.git",
+    "commit": "4257f44b0ff1181dedaedee6a447e133219fcebf",
+    "expected_sanitized_base_commit": "661004b55985557eff2c11b0267ed1344bcb6e0a"
+  },
+  "selection": {
+    "method": "frozen_purposive_difficulty_screen",
+    "criteria": [
+      "multi-step algorithm or state update",
+      "fast focused pytest target",
+      "no external service or large fixture",
+      "no reference repair inspected during selection"
+    ],
+    "note": "This pool screens for non-saturated tasks before selector experiments; it is not a representative QuixBugs sample."
+  },
+  "tasks": [
+    {
+      "task_id": "SHORTEST_PATH_LENGTH",
+      "program_path": "python_programs/shortest_path_length.py",
+      "pytest_target": "python_testcases/test_shortest_path_length.py",
+      "family": "single-source shortest path"
+    },
+    {
+      "task_id": "SHORTEST_PATH_LENGTHS",
+      "program_path": "python_programs/shortest_path_lengths.py",
+      "pytest_target": "python_testcases/test_shortest_path_lengths.py",
+      "family": "all-pairs shortest path"
+    },
+    {
+      "task_id": "SHORTEST_PATHS",
+      "program_path": "python_programs/shortest_paths.py",
+      "pytest_target": "python_testcases/test_shortest_paths.py",
+      "family": "negative-weight shortest paths"
+    },
+    {
+      "task_id": "MINIMUM_SPANNING_TREE",
+      "program_path": "python_programs/minimum_spanning_tree.py",
+      "pytest_target": "python_testcases/test_minimum_spanning_tree.py",
+      "family": "minimum spanning tree"
+    },
+    {
+      "task_id": "KNAPSACK",
+      "program_path": "python_programs/knapsack.py",
+      "pytest_target": "python_testcases/test_knapsack.py",
+      "family": "dynamic programming"
+    },
+    {
+      "task_id": "SHUNTING_YARD",
+      "program_path": "python_programs/shunting_yard.py",
+      "pytest_target": "python_testcases/test_shunting_yard.py",
+      "family": "expression parsing"
+    }
+  ]
+}

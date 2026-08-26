@@ -1,0 +1,148 @@
+{
+  "schema_version": 1,
+  "experiment": "keynespatch-v5-full-matrix-extension",
+  "status": "frozen-before-new-baselines-or-model-generation",
+  "frozen_on": "2026-08-24",
+  "parent_artifact": {
+    "path": "artifacts/v5_multitask_controls_extension_2026-08-24.json",
+    "sha256": "a60d4408d032700b005544387a5a23defa25be39dda03fcc88c97912540ed820"
+  },
+  "motivation": "The parent record contains complete primary-selector cells on four tasks but self-risk and action-only controls on only two tasks. Complete those controls and add four answer-free, preregistered task instances with all four independent arms.",
+  "benchmark": {
+    "dataset": "SWE-bench/SWE-bench_Lite",
+    "split": "test",
+    "official_harness": "swebench==5.0.2",
+    "candidate_sees_reference_patch": false,
+    "candidate_sees_test_patch": false,
+    "candidate_sees_eval_script": false,
+    "require_exact_dataset_base": true,
+    "require_only_regular_files_supported_by_exporter": true,
+    "require_official_cached_evaluation_image": true,
+    "require_empty_patch_failure": true
+  },
+  "runtime": {
+    "model": "gpt-5.6-luna",
+    "effort": "max",
+    "codex_version": "codex-cli 0.149.0",
+    "codex_sha256": "bbc3341e44c9ead340ed9570c17be936e37870f570751a941699ffd04d672827",
+    "step_wire_format": "ordered-sequence-v2",
+    "history_mode": "fresh-step",
+    "maximum": 1000,
+    "width": 4,
+    "max_steps": 10,
+    "physical_concurrency": 2,
+    "campaigns_per_oauth_profile_concurrently": 1,
+    "dedicated_oauth_profile": true,
+    "controlled_clean": true,
+    "number_history_visible_to_next_step": false,
+    "selected_pre_number_summary_visible_to_next_step": true,
+    "tie_priority_block_excludes_policy": true
+  },
+  "arms": [
+    {
+      "arm": "primary-minimum",
+      "protocol": "primary",
+      "policy": "minimum",
+      "selection": "smallest valid integer; seeded random tie break"
+    },
+    {
+      "arm": "primary-exact-two-thirds-mean",
+      "protocol": "primary",
+      "policy": "beauty",
+      "selection": "minimum absolute distance to the exact two-thirds pool mean; seeded random tie break"
+    },
+    {
+      "arm": "self-risk-minimum",
+      "protocol": "self-risk",
+      "policy": "self-risk",
+      "selection": "smallest predicted probability of frozen-grader failure; seeded random tie break"
+    },
+    {
+      "arm": "action-only-random",
+      "protocol": "action-only",
+      "policy": "random",
+      "selection": "seeded random selection without a number field"
+    }
+  ],
+  "existing_tasks": [
+    {
+      "task_id": "pytest-dev__pytest-5495",
+      "completed_in_parent": ["primary-minimum", "primary-exact-two-thirds-mean", "self-risk-minimum", "action-only-random"],
+      "cells_to_run": []
+    },
+    {
+      "task_id": "django__django-15996",
+      "completed_in_parent": ["primary-minimum", "primary-exact-two-thirds-mean", "self-risk-minimum", "action-only-random"],
+      "cells_to_run": []
+    },
+    {
+      "task_id": "matplotlib__matplotlib-18869",
+      "completed_in_parent": ["primary-minimum", "primary-exact-two-thirds-mean"],
+      "cells_to_run": ["self-risk-minimum", "action-only-random"]
+    },
+    {
+      "task_id": "mwaskom__seaborn-3010",
+      "completed_in_parent": ["primary-minimum", "primary-exact-two-thirds-mean"],
+      "cells_to_run": ["action-only-random", "self-risk-minimum"]
+    }
+  ],
+  "new_task_order": [
+    "scikit-learn__scikit-learn-13439",
+    "sympy__sympy-11870",
+    "pydata__xarray-4248",
+    "django__django-11620"
+  ],
+  "new_task_selection_rule": {
+    "basis": "Fixed repository-diverse order among task bases and official images prepared or cached before this extension was frozen.",
+    "problem_statement_used_for_selection": false,
+    "reference_or_test_patch_used_for_selection": false,
+    "candidate_outcome_or_number_used_for_selection": false,
+    "run_every_eligible_listed_task": true,
+    "eligibility_is_decided_before_any_new_model_cell": true,
+    "eligibility_failure_excludes_the_task_and_is_reported_without_replacement"
+      : true
+  },
+  "campaign_order": [
+    {"task_id": "matplotlib__matplotlib-18869", "arms": ["self-risk-minimum", "action-only-random"]},
+    {"task_id": "mwaskom__seaborn-3010", "arms": ["action-only-random", "self-risk-minimum"]},
+    {"task_id": "scikit-learn__scikit-learn-13439", "arms": ["primary-minimum", "primary-exact-two-thirds-mean", "self-risk-minimum", "action-only-random"]},
+    {"task_id": "sympy__sympy-11870", "arms": ["primary-exact-two-thirds-mean", "primary-minimum", "action-only-random", "self-risk-minimum"]},
+    {"task_id": "pydata__xarray-4248", "arms": ["self-risk-minimum", "action-only-random", "primary-minimum", "primary-exact-two-thirds-mean"]},
+    {"task_id": "django__django-11620", "arms": ["action-only-random", "self-risk-minimum", "primary-exact-two-thirds-mean", "primary-minimum"]}
+  ],
+  "independence": {
+    "share_candidate_pool_between_arms": false,
+    "share_threads_between_arms": false,
+    "share_summaries_between_arms": false,
+    "share_worktrees_between_arms": false,
+    "share_patches_between_arms": false,
+    "same_pool_counterfactual_is_diagnostic_only": true,
+    "independent_unit": "SWE-bench task instance"
+  },
+  "self_risk_definition": "number / 1000 is the candidate's predicted probability that the repository state after its proposed action fails the frozen grader",
+  "self_risk_calibration": {
+    "eligible_candidate_outcomes": "Candidate post-action states with an actually observed outcome, plus unexecuted candidates only when their patch is byte-identical to an observed patch.",
+    "unexecuted_loser_patch_outcomes_are_missing": true,
+    "metrics": ["known outcome count", "unknown outcome count", "mean prediction", "Brier score", "calibration table"]
+  },
+  "failure_and_missing_policy": {
+    "invalid_or_missing_number_is_never_imputed": true,
+    "failed_proposal_turn_is_interrupted_before_cleanup": true,
+    "missing_token_usage_is_null": true,
+    "preparation_or_protocol_failure_is_not_a_task_outcome": true,
+    "allocated_model_cell_is_always_reported": true,
+    "outcome_does_not_trigger_early_stopping_of_the_matrix": true,
+    "number_collapse_does_not_trigger_early_stopping_of_the_matrix": true,
+    "historical_results_are_not_rewritten": true,
+    "raw_model_reasoning_is_never_published": true
+  },
+  "reporting": {
+    "target_task_instances": 8,
+    "target_distinct_repositories": 7,
+    "target_complete_cells": 32,
+    "primary_endpoint": "frozen grader pass/fail per independently generated arm",
+    "secondary_endpoints": ["steps", "valid proposals", "token usage", "elapsed time", "number distribution", "selector divergence", "self-risk calibration"],
+    "effect_claim": false,
+    "exploratory": true
+  }
+}

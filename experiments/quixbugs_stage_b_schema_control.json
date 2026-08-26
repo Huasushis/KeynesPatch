@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "benchmark": "QuixBugs",
+  "design_name": "quixbugs-v3-stage-b-schema-control",
+  "design_kind": "screening",
+  "description": "STATUS: FROZEN GATED EXPANSION; 8 new generation turns. Run only after the finalized Stage A prerequisite passes its automated completeness, probe-variation, selector-disagreement, and resolved-count gate under the same credential epoch and frozen Codex/model/effort, grader, pipeline, and execution policy. Generate one independent vanilla pool of four per Stage A task. Compare these controls only with candidate[0:4] from the already-frozen Stage A primary pools; do not rerun primary or choose another prefix after seeing results. This estimates output-schema reliability, cost, patch, and grader differences, not selector efficacy. Repeated n=1/2/4 prefixes are paired summaries of two pools, not additional experimental units. Stage C remains blocked until this stage finalizes completely.",
+  "model": "gpt-5.6-luna",
+  "effort": "max",
+  "physical_concurrency": 2,
+  "turn_timeout_seconds": 1800,
+  "usage_timeout_seconds": 30,
+  "grade_timeout_seconds": 30,
+  "transport_proxy_policy": "require-lowercase-http-and-https",
+  "prerequisite": {
+    "schema_version": 1,
+    "required": true,
+    "predecessor_role": "stage_a",
+    "predecessor_design_name": "quixbugs-v3-stage-a-primary-core",
+    "predecessor_design_sha256": "c7caaa7b91f7e0d09d845626d7c4ea0ce10e9408ee899a4c7533a6146702a98b",
+    "gate_policy_sha256": "26186eda2a161e496268c3f3948818f140217b7de0c1dd2e695b69e12be80945"
+  },
+  "cells": [
+    {
+      "task_id": "LEVENSHTEIN",
+      "protocol": "vanilla",
+      "M": 1000,
+      "pool_size": 4,
+      "seed": 20260823,
+      "replicate": 0
+    },
+    {
+      "task_id": "TOPOLOGICAL_ORDERING",
+      "protocol": "vanilla",
+      "M": 1000,
+      "pool_size": 4,
+      "seed": 20260823,
+      "replicate": 0
+    }
+  ]
+}

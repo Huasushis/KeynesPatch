@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "benchmark": "QuixBugs",
+  "design_name": "quixbugs-v3-stage-a-primary-core",
+  "design_kind": "screening",
+  "description": "STATUS: FROZEN, BLOCKED UNTIL THE FINALIZED DEDICATED-OAUTH SMOKE PASSES; 16 generation turns. Run exactly two harder tasks with independent primary/M=1000 pools of eight. The automated gate requires 16/16 complete trajectory, schema, usage, patch-export, grader, formal-evidence, retention, and hash-chain records; at least two distinct numbers in each pool; at least one exact minimum-versus-beauty winner disagreement among the predeclared n=4/n=8 prefixes; and 1..14 total grader-resolved candidates. Each pool—not repeated nested prefixes—is the experimental unit. Passing commits the already-frozen sequential B-D expansion before selecting a favorable configuration. Constant probes, no disagreement, 0/16 resolved, or 15/16-16/16 resolved stop QuixBugs. No percentage-significance gate applies.",
+  "model": "gpt-5.6-luna",
+  "effort": "max",
+  "physical_concurrency": 2,
+  "turn_timeout_seconds": 1800,
+  "usage_timeout_seconds": 30,
+  "grade_timeout_seconds": 30,
+  "transport_proxy_policy": "require-lowercase-http-and-https",
+  "prerequisite": {
+    "schema_version": 1,
+    "required": true,
+    "predecessor_role": "smoke",
+    "predecessor_design_name": "quixbugs-v3-smoke",
+    "predecessor_design_sha256": "842f57cdb5ffe85452059beec1be7ab6769089d85d7eb60d1105e7002f3d81ad",
+    "gate_policy_sha256": "d837f5f7541d8add516c55da5ec4dd59aef89f5d5852434b8e4a39e0884d220c"
+  },
+  "cells": [
+    {
+      "task_id": "LEVENSHTEIN",
+      "protocol": "primary",
+      "M": 1000,
+      "pool_size": 8,
+      "seed": 20260822,
+      "replicate": 0
+    },
+    {
+      "task_id": "TOPOLOGICAL_ORDERING",
+      "protocol": "primary",
+      "M": 1000,
+      "pool_size": 8,
+      "seed": 20260822,
+      "replicate": 0
+    }
+  ]
+}

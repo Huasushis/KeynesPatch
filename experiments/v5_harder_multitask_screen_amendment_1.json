@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "experiment": "keynespatch-v5-harder-multitask-screen-amendment-1",
+  "parent": "experiments/v5_harder_multitask_screen.json",
+  "status": "frozen-before-replacement-preparation",
+  "frozen_on": "2026-08-24",
+  "trigger": [
+    "sphinx-doc__sphinx-8713 was rejected before model use because the cached image HEAD changed file content relative to the dataset base",
+    "pydata__xarray-4248 ended in a dynamic-call schema failure and produced no task-level grader outcome",
+    "the parent gate still lacked three completed unique task screens"
+  ],
+  "replacement_rule": {
+    "candidate_source": "official SWE-bench Lite images cached before this amendment",
+    "ordering": "ascending instance_id byte order",
+    "exclude": [
+      "instances in the parent task list",
+      "instances previously used by any KeynesPatch campaign",
+      "instances whose answer-free base preparation fails integrity checks"
+    ],
+    "selected_instance": "astropy__astropy-14182",
+    "selection_used_problem_statement": false,
+    "selection_used_reference_or_test_patch": false,
+    "selection_used_candidate_outcome_or_number": false
+  },
+  "cell": {
+    "protocol": "primary",
+    "policy": "minimum",
+    "width": 1,
+    "maximum": 1000,
+    "max_steps": 10,
+    "step_wire_format": "ordered-sequence-v2",
+    "history_mode": "fresh-step",
+    "physical_concurrency": 1,
+    "grade_timeout_seconds": 600,
+    "require_empty_patch_failure": true
+  },
+  "analysis_policy": {
+    "count_as_one_unique_task_if_completed": true,
+    "do_not_count_preparation_or_protocol_failures_as_task_outcomes": true,
+    "retain_parent_expansion_gate": true,
+    "effect_claim": false
+  }
+}

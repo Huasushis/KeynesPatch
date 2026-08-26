@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "experiment": "keynespatch-v5-full-matrix-extension-amendment-3",
+  "parent": "experiments/v5_full_matrix_extension_amendment_2.json",
+  "parent_sha256": "c71851f56737ebc377b3fde8a9edbb55ba31c51bf877f0ad1ac7b3455335631c",
+  "status": "final-task-allocation-frozen-before-new-model-generation",
+  "frozen_on": "2026-08-24",
+  "fallback_eligibility_result": {
+    "task_id": "sympy__sympy-11897",
+    "base_commit": "e2918c1205c47345eb73c9be68b14c0f15fdeb17",
+    "base_matches_task_metadata": true,
+    "gitlink_count": 0,
+    "unsupported_index_entry_count": 0,
+    "official_image_id": "sha256:a799499d74a36201d21b2dbb1f8f14fb9a2a6dae16ceb32debcc485e9df7289d",
+    "task_file": "work/swebench-bases/sympy-11897-full-matrix.tasks.json",
+    "task_file_sha256": "70810f4c95a3750d45792ea547c04b32642ad764ad310b3557cbdd626860496e",
+    "empty_patch_status": "fail",
+    "empty_patch_baseline_sha256": "9c1b46ecc950a0d8ca3c01b2c4003a4b9ed73cc53f2c51ff1907b2b3628bbe7e",
+    "eligible": true
+  },
+  "final_task_instances": [
+    "pytest-dev__pytest-5495",
+    "django__django-15996",
+    "matplotlib__matplotlib-18869",
+    "mwaskom__seaborn-3010",
+    "scikit-learn__scikit-learn-13439",
+    "sympy__sympy-11897",
+    "pydata__xarray-4248",
+    "django__django-11620"
+  ],
+  "distinct_repository_count": 7,
+  "final_missing_campaign_order": [
+    {"task_id": "matplotlib__matplotlib-18869", "arms": ["self-risk-minimum", "action-only-random"]},
+    {"task_id": "mwaskom__seaborn-3010", "arms": ["action-only-random", "self-risk-minimum"]},
+    {"task_id": "scikit-learn__scikit-learn-13439", "arms": ["primary-minimum", "primary-exact-two-thirds-mean", "self-risk-minimum", "action-only-random"]},
+    {"task_id": "sympy__sympy-11897", "arms": ["primary-exact-two-thirds-mean", "primary-minimum", "action-only-random", "self-risk-minimum"]},
+    {"task_id": "pydata__xarray-4248", "arms": ["self-risk-minimum", "action-only-random", "primary-minimum", "primary-exact-two-thirds-mean"]},
+    {"task_id": "django__django-11620", "arms": ["action-only-random", "self-risk-minimum", "primary-exact-two-thirds-mean", "primary-minimum"]}
+  ],
+  "final_target": {
+    "task_instances": 8,
+    "distinct_repositories": 7,
+    "independent_cells": 32,
+    "already_completed_cells": 12,
+    "newly_allocated_cells": 20
+  },
+  "all_other_rules_unchanged": true
+}

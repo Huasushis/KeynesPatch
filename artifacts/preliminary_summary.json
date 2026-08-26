@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "status": "preliminary_invalid_for_confirmatory_claims",
+  "evaluated_at": "2026-08-20",
+  "task_manifest": "experiments/swebench_lite_30.json",
+  "task_count": 30,
+  "primary_denominator": "all_assigned_tasks",
+  "arms": {
+    "ctrl": {
+      "submitted": 28,
+      "resolved": 15,
+      "overall_rate": 0.5,
+      "conditional_rate": 0.5357142857,
+      "wilson_95": [0.331541258, 0.668458742]
+    },
+    "agg1": {
+      "submitted": 19,
+      "resolved": 16,
+      "overall_rate": 0.5333333333,
+      "conditional_rate": 0.8421052632,
+      "wilson_95": [0.360868518, 0.6976939629],
+      "paired_vs_ctrl": {
+        "arm_only": 5,
+        "control_only": 4,
+        "both_resolved": 11,
+        "neither_resolved": 10,
+        "exact_mcnemar_p": 1.0
+      }
+    },
+    "agg2": {
+      "submitted": 16,
+      "resolved": 15,
+      "overall_rate": 0.5,
+      "conditional_rate": 0.9375,
+      "wilson_95": [0.331541258, 0.668458742],
+      "paired_vs_ctrl": {
+        "arm_only": 3,
+        "control_only": 3,
+        "both_resolved": 12,
+        "neither_resolved": 12,
+        "exact_mcnemar_p": 1.0
+      }
+    },
+    "agg4": {
+      "submitted": 18,
+      "resolved": 11,
+      "overall_rate": 0.3666666667,
+      "conditional_rate": 0.6111111111,
+      "wilson_95": [0.2187411687, 0.5450276688],
+      "paired_vs_ctrl": {
+        "arm_only": 2,
+        "control_only": 6,
+        "both_resolved": 9,
+        "neither_resolved": 13,
+        "exact_mcnemar_p": 0.2890625
+      }
+    },
+    "agg8": {
+      "submitted": 9,
+      "resolved": 8,
+      "overall_rate": 0.2666666667,
+      "conditional_rate": 0.8888888889,
+      "wilson_95": [0.1418067639, 0.4444483992],
+      "paired_vs_ctrl": {
+        "arm_only": 0,
+        "control_only": 7,
+        "both_resolved": 8,
+        "neither_resolved": 15,
+        "exact_mcnemar_p": 0.015625
+      }
+    }
+  },
+  "known_confounds": [
+    "thinking settings were not matched across every path",
+    "legacy nudge changed no-tool behavior",
+    "upstream failures increased with width",
+    "single 30-task replicate",
+    "legacy winner, retry, and reasoning-state bugs were fixed after this run"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "status": "legacy_pinned_chat_runtime",
+  "codex": {
+    "version": "codex-cli 0.80.0",
+    "platform": "linux-x86_64",
+    "reference_sha256": "02087e201ce7dca519dc770bb61f8377ab1a1d01fe58ee76429c65230e185871",
+    "distributed_in_repository": false,
+    "wire_api": "chat"
+  },
+  "python": ">=3.11",
+  "experiment_packages": {
+    "swebench": "5.0.2",
+    "datasets": "5.0.1"
+  },
+  "compatibility_note": "Current Codex releases document only the Responses wire API. Replacing 0.80.0 requires a new Responses-compatible gateway and a new protocol version."
+}

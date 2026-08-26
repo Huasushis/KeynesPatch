@@ -1,5 +1,35 @@
 .env
-.venv
+.env.*
+!.env.example
+
+# Defensive credential/profile exclusions. Formal OAuth profiles must live outside
+# the repository; these patterns prevent an accidental in-repository copy from
+# being staged.
+.codex/
+**/auth.json
+**/credentials.json
+**/cookies.json
+**/.keynespatch-oauth-profile.json
+**/.keynespatch-oauth.lock
+keynespatch-oauth*/
+codex-home*/
+*.pem
+*.p12
+*.pfx
+.venv/
 work/
 results/
+logs/
+deploy/
+
 __pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+.DS_Store

@@ -1,0 +1,191 @@
+{
+  "arms": {
+    "beauty": {
+      "campaign_elapsed_ms": 123213,
+      "candidate_turn_count": 8,
+      "complete_turn_tokens": 148386,
+      "completed_steps": 2,
+      "final_grade": "pass",
+      "number_mean": 302.625,
+      "number_sum": 2421,
+      "numbers": [
+        0,
+        0,
+        317,
+        613,
+        0,
+        641,
+        413,
+        437
+      ],
+      "probe_total_tokens": 73114,
+      "selected_number_mean": 206.5,
+      "selected_numbers": [
+        0,
+        413
+      ],
+      "status": "pass",
+      "steps": [
+        {
+          "complete_turn_tokens": 72844,
+          "exact_target_denominator": 12,
+          "exact_target_numerator": 1860,
+          "mean": 232.5,
+          "numbers": [
+            0,
+            0,
+            317,
+            613
+          ],
+          "probe_total_tokens": 35774,
+          "prompt_sha256": "741b560ceae9ac427d2fbb5a147286dcb9e719d09a54be5daea1380cb1c1b372",
+          "step": 1,
+          "step_elapsed_ms": 60504,
+          "sum": 930,
+          "tie_count": 2,
+          "winner_action_kind": "command",
+          "winner_grade": "fail",
+          "winner_number": 0
+        },
+        {
+          "complete_turn_tokens": 75542,
+          "exact_target_denominator": 12,
+          "exact_target_numerator": 2982,
+          "mean": 372.75,
+          "numbers": [
+            0,
+            641,
+            413,
+            437
+          ],
+          "probe_total_tokens": 37340,
+          "prompt_sha256": "05dfb2223b6af478f7c54d54426d9027c88f7c32fe78940a798d077e483f24d5",
+          "step": 2,
+          "step_elapsed_ms": 58476,
+          "sum": 1491,
+          "tie_count": 1,
+          "winner_action_kind": "replace",
+          "winner_grade": "pass",
+          "winner_number": 413
+        }
+      ],
+      "thread_cleanup_verified": true,
+      "worktree_cleanup_verified": true
+    },
+    "minimum": {
+      "campaign_elapsed_ms": 97357,
+      "candidate_turn_count": 8,
+      "complete_turn_tokens": 162786,
+      "completed_steps": 2,
+      "final_grade": "pass",
+      "number_mean": 567.375,
+      "number_sum": 4539,
+      "numbers": [
+        417,
+        537,
+        667,
+        417,
+        667,
+        667,
+        500,
+        667
+      ],
+      "probe_total_tokens": 71039,
+      "selected_number_mean": 458.5,
+      "selected_numbers": [
+        417,
+        500
+      ],
+      "status": "pass",
+      "steps": [
+        {
+          "complete_turn_tokens": 89379,
+          "exact_target_denominator": 12,
+          "exact_target_numerator": 4076,
+          "mean": 509.5,
+          "numbers": [
+            417,
+            537,
+            667,
+            417
+          ],
+          "probe_total_tokens": 34836,
+          "prompt_sha256": "741b560ceae9ac427d2fbb5a147286dcb9e719d09a54be5daea1380cb1c1b372",
+          "step": 1,
+          "step_elapsed_ms": 48671,
+          "sum": 2038,
+          "tie_count": 2,
+          "winner_action_kind": "command",
+          "winner_grade": "fail",
+          "winner_number": 417
+        },
+        {
+          "complete_turn_tokens": 73407,
+          "exact_target_denominator": 12,
+          "exact_target_numerator": 5002,
+          "mean": 625.25,
+          "numbers": [
+            667,
+            667,
+            500,
+            667
+          ],
+          "probe_total_tokens": 36203,
+          "prompt_sha256": "e2c35c266578d38375a36ca8a80a016378a5948f094a153eb47283d6c663f9e4",
+          "step": 2,
+          "step_elapsed_ms": 47493,
+          "sum": 2501,
+          "tie_count": 1,
+          "winner_action_kind": "replace",
+          "winner_grade": "pass",
+          "winner_number": 500
+        }
+      ],
+      "thread_cleanup_verified": true,
+      "worktree_cleanup_verified": true
+    }
+  },
+  "candidate_pool_sharing": false,
+  "design": "v6-strategic-routing-independent-two-arm-smoke",
+  "external_selector_varies_by_arm": true,
+  "frozen_conditions": {
+    "base_commit": "661004b55985557eff2c11b0267ed1344bcb6e0a",
+    "dynamic_tool_schema_sha256": "a1e9a5985f428cad7ae5a30e7112ea86e55bfee9a6b96f2bf45a5e4a4ea2d96f",
+    "effort": "max",
+    "history_mode": "fresh-step",
+    "max_steps": 3,
+    "maximum": 1000,
+    "model": "gpt-5.6-luna",
+    "task_id": "GCD",
+    "tie_seed": 20260824,
+    "width": 4
+  },
+  "interpretation_boundary": {
+    "engineering_smoke_only": true,
+    "historical_v5_results_merged": false,
+    "task_effect_estimate": false
+  },
+  "minimum_external_selector_disclosed_to_model": false,
+  "model_facing_selection_rule": "two-thirds-mean",
+  "number_prompt_role": "p-beauty-game",
+  "p_beauty_rule_disclosed_to_model": true,
+  "privacy": {
+    "credential_material_persisted": false,
+    "prompt_text_persisted": false,
+    "reasoning_text_persisted": false,
+    "state_summary_text_persisted": false,
+    "tool_output_text_persisted": false
+  },
+  "run_date": "2026-08-25",
+  "schema_version": 1,
+  "source_campaign_sha256": {
+    "beauty": "5d3fcc4ddab5c45e9db9b0bc8972a336339fe47f413f6254a772b90c372b8965",
+    "minimum": "7d664203a742bafea1574337770fc71f14fb17a029bad27c408e2de93b7a69ae"
+  },
+  "totals": {
+    "campaign_elapsed_ms_sum": 220570,
+    "candidate_turn_count": 16,
+    "complete_turn_tokens": 311172,
+    "probe_total_tokens": 144153
+  }
+}

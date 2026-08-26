@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "experiment": "keynespatch-v5-harder-multitask-screen-amendment-2",
+  "parent": "experiments/v5_harder_multitask_screen_amendment_1.json",
+  "status": "frozen-before-replacement-preparation",
+  "frozen_on": "2026-08-24",
+  "trigger": "astropy__astropy-14182 failed the frozen answer-free base-content integrity check before model use",
+  "continued_frozen_order": {
+    "selected_instance": "astropy__astropy-7746",
+    "selection_used_problem_statement": false,
+    "selection_used_reference_or_test_patch": false,
+    "selection_used_candidate_outcome_or_number": false
+  },
+  "cell_inherits_parent_without_change": true,
+  "effect_claim": false
+}

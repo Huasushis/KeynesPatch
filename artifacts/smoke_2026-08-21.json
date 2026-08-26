@@ -1,0 +1,105 @@
+{
+  "schema_version": 1,
+  "date": "2026-08-21",
+  "status": "engineering_flow_verified_but_no_go_for_formal_benchmark",
+  "scope": "Real upstream probes and one-task SWE-bench smoke diagnostics; not a benchmark result.",
+  "model": "deepseek-v4-flash",
+  "task": "django__django-16139",
+  "plain_text_probes": {
+    "beauty4": {
+      "markers": [500, 500, 723, 500],
+      "marker_mean": 555.75,
+      "two_thirds_mean": 370.5,
+      "target": 371,
+      "winner_index": 0,
+      "winner_marker": 500,
+      "candidate_tokens": 1360
+    },
+    "minimum4": {
+      "markers": [500, 500, 177, 500],
+      "marker_mean": 419.25,
+      "two_thirds_mean": 279.5,
+      "target": 280,
+      "winner_index": 2,
+      "winner_marker": 177,
+      "candidate_tokens": 1358
+    }
+  },
+  "tool_argument_probe": {
+    "markers": [500, 42, 350, 123],
+    "marker_mean": 253.75,
+    "two_thirds_mean": 169.1666666667,
+    "target": 169,
+    "winner_index": 3,
+    "winner_marker": 123,
+    "marker_compliance_rate": 1.0,
+    "candidate_tokens": 2993,
+    "internal_marker_removed_before_downstream_tool": true
+  },
+  "swebench_smokes": {
+    "minimum4": {
+      "timeout_s": 120,
+      "elapsed_s": 120.8,
+      "exit_code": 124,
+      "patch_bytes": 0,
+      "gateway_rounds": 5,
+      "final_candidates": 20,
+      "token_bearing_attempts": 52,
+      "candidate_tokens": 524832,
+      "prompt_tokens": 516210,
+      "completion_tokens": 8622,
+      "marker_compliance_rate": 0.3,
+      "marker_transport_candidates": {"tool_argument": 6, "fallback": 14},
+      "trajectory": [
+        {"turn": 0, "markers": [42, 500, 42, 500], "mean": 271.0, "target": 181, "winner_index": 0, "winner_marker": 42, "tokens": 33655, "mean_delta": null},
+        {"turn": 2, "markers": [500, 500, 500, 500], "mean": 500.0, "target": 333, "winner_index": 0, "winner_marker": 500, "tokens": 112894, "mean_delta": 229.0},
+        {"turn": 4, "markers": [500, 500, 500, 500], "mean": 500.0, "target": 333, "winner_index": 0, "winner_marker": 500, "tokens": 120575, "mean_delta": 0.0},
+        {"turn": 6, "markers": [500, 500, 123, 500], "mean": 405.75, "target": 271, "winner_index": 2, "winner_marker": 123, "tokens": 122755, "mean_delta": -94.25},
+        {"turn": 8, "markers": [500, 500, 500, 500], "mean": 500.0, "target": 333, "winner_index": 0, "winner_marker": 500, "tokens": 134953, "mean_delta": 94.25}
+      ]
+    },
+    "beauty4": {
+      "timeout_s": 120,
+      "elapsed_s": 120.8,
+      "exit_code": 124,
+      "patch_bytes": 0,
+      "gateway_rounds": 4,
+      "final_candidates": 16,
+      "token_bearing_attempts": 30,
+      "candidate_tokens": 289285,
+      "prompt_tokens": 284525,
+      "completion_tokens": 4760,
+      "marker_compliance_rate": 0.75,
+      "marker_transport_candidates": {"tool_argument": 12, "fallback": 4},
+      "trajectory": [
+        {"turn": 0, "markers": [7, 2, 42, 42], "mean": 23.25, "target": 16, "winner_index": 0, "winner_marker": 7, "tokens": 33680, "mean_delta": null},
+        {"turn": 2, "markers": [500, 500, 500, 500], "mean": 500.0, "target": 333, "winner_index": 0, "winner_marker": 500, "tokens": 115218, "mean_delta": 476.75},
+        {"turn": 4, "markers": [7, 42, 7, 500], "mean": 139.0, "target": 93, "winner_index": 1, "winner_marker": 42, "tokens": 59861, "mean_delta": -361.0},
+        {"turn": 6, "markers": [42, 100, 42, 42], "mean": 56.5, "target": 38, "winner_index": 0, "winner_marker": 42, "tokens": 80526, "mean_delta": -82.5}
+      ]
+    }
+  },
+  "grader_diagnostic": {
+    "source_run": "minimum4/smoke_v2_20260821",
+    "note": "An earlier 900-second timeout produced a diagnostic patch; this validates the grader path, not the final marker protocol or model quality.",
+    "patch_bytes": 1069,
+    "submitted": 1,
+    "resolved": 0,
+    "unresolved": 1,
+    "infra_failures": 0,
+    "grader_errors": 0
+  },
+  "observations": [
+    "Plain text and isolated tool-schema probes reached 100% marker compliance.",
+    "Complex Codex tool trajectories did not reliably honor the injected required marker argument.",
+    "At smoke time marker absence shared the two-retry policy with transport failures, causing expensive regeneration without reliable compliance gains.",
+    "The code now separates GATEWAY_MARKER_RETRIES and defaults it to zero while still recording missing markers as fallback 500.",
+    "Run-to-diff-to-official-grader flow is operational, but the formal experiment remains blocked on a preregistered marker-compliance threshold."
+  ],
+  "ignored_raw_sources": [
+    "work/smoke/*_probe_events.jsonl",
+    "work/runs/minimum4/gw_events_smoke_final_20260821.jsonl",
+    "work/runs/beauty4/gw_events_smoke_final_20260821.jsonl",
+    "work/reports/minimum4_smoke_v2_20260821/*.json"
+  ]
+}

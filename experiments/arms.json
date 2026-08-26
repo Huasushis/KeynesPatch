@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "description": "V2 main groups are minimum4 and beauty4; auxiliary and legacy arms are retained for diagnostics and reproduction.",
+  "arms": {
+    "ctrl": {
+      "gateway_n": 0,
+      "port": 9310,
+      "description": "Direct upstream baseline."
+    },
+    "proxy1": {
+      "gateway_n": 1,
+      "selector": "first",
+      "port": 9321,
+      "description": "Transparent one-candidate gateway control."
+    },
+    "first4": {
+      "gateway_n": 4,
+      "selector": "first",
+      "port": 9341,
+      "auxiliary": true,
+      "description": "Auxiliary position diagnostic: take first successful candidate."
+    },
+    "random4": {
+      "gateway_n": 4,
+      "selector": "random",
+      "port": 9342,
+      "auxiliary": true,
+      "description": "Auxiliary matched random selector retained for diagnostics."
+    },
+    "minimum4": {
+      "gateway_n": 4,
+      "selector": "minimum",
+      "port": 9343,
+      "description": "Main control: select the smallest effective marker among four candidates."
+    },
+    "beauty2": {
+      "gateway_n": 2,
+      "selector": "beauty",
+      "port": 9322,
+      "description": "Two-candidate Keynesian beauty-contest selection."
+    },
+    "beauty4": {
+      "gateway_n": 4,
+      "selector": "beauty",
+      "port": 9344,
+      "description": "Four-candidate Keynesian beauty-contest selection."
+    },
+    "beauty8": {
+      "gateway_n": 8,
+      "selector": "beauty",
+      "port": 9388,
+      "description": "Eight-candidate scaling diagnostic."
+    },
+    "agg1": {
+      "gateway_n": 1,
+      "selector": "beauty",
+      "port": 9311,
+      "legacy": true,
+      "description": "Legacy label from the preliminary run."
+    },
+    "agg2": {
+      "gateway_n": 2,
+      "selector": "beauty",
+      "port": 9312,
+      "legacy": true,
+      "description": "Legacy label from the preliminary run."
+    },
+    "agg4": {
+      "gateway_n": 4,
+      "selector": "beauty",
+      "port": 9314,
+      "legacy": true,
+      "description": "Legacy label from the preliminary run."
+    },
+    "agg8": {
+      "gateway_n": 8,
+      "selector": "beauty",
+      "port": 9318,
+      "legacy": true,
+      "description": "Legacy label from the preliminary run."
+    }
+  }
+}

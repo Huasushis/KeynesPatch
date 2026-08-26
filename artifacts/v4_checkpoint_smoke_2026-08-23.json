@@ -1,0 +1,258 @@
+{
+  "benchmark": "QuixBugs",
+  "bootstrap": {
+    "extra_generation_turns": 0,
+    "reason": "codex-0.149-cannot-fork-a-thread-without-a-completed-turn",
+    "round_one": "independent-equivalent-clean-threads",
+    "strict_common_winner_parent_from_round": 2
+  },
+  "effort": "max",
+  "experiment": "keynespatch-v4-checkpoint-smoke-analysis",
+  "interpretation": {
+    "effect_claim": false,
+    "status": "engineering-smoke-only",
+    "token_policy": "child-thread-total-minus-parent-winner-thread-total"
+  },
+  "post_run_private_cleanup": {
+    "daily_codex_profile_touched": false,
+    "dedicated_profile_auth_or_config_deleted": false,
+    "experiment_rollouts_deleted": 8,
+    "experiment_shell_snapshots_deleted": 6,
+    "remaining_experiment_rollouts": 0,
+    "remaining_experiment_shell_snapshots": 0,
+    "thread_deleted_notifications_observed": 8,
+    "verified": true
+  },
+  "maximum": 1000,
+  "model": "gpt-5.6-luna",
+  "overall": {
+    "all_graders_passed": true,
+    "number_mean": 2.25,
+    "thread_history_verified": true,
+    "turn_token_mean": 57097.25,
+    "winner_patch_verified": true
+  },
+  "privacy": {
+    "credentials_or_proxy_values_persisted": false,
+    "model_text_persisted": false,
+    "raw_thread_or_turn_ids_persisted": false,
+    "reasoning_persisted": false,
+    "tool_arguments_or_output_persisted": false
+  },
+  "protocol": "primary",
+  "round_count": 2,
+  "rounds": [
+    {
+      "all_children_copied_expected_turns": true,
+      "all_graders_passed": true,
+      "beauty_winner": {
+        "candidate_id": "r01-c01",
+        "number": 1
+      },
+      "candidate_count": 2,
+      "candidates": [
+        {
+          "candidate_id": "r01-c00",
+          "command_execution_count": 13,
+          "copied_turn_count": 0,
+          "file_change_count": 1,
+          "grade_status": "pass",
+          "inherited_token_baseline": 0,
+          "last_model_call_tokens": 13549,
+          "number": 6,
+          "observed_thread_total_tokens": 98675,
+          "ordinal": 1,
+          "round": 1,
+          "selected": false,
+          "turn_total_tokens": 98675
+        },
+        {
+          "candidate_id": "r01-c01",
+          "command_execution_count": 3,
+          "copied_turn_count": 0,
+          "file_change_count": 1,
+          "grade_status": "pass",
+          "inherited_token_baseline": 0,
+          "last_model_call_tokens": 10144,
+          "number": 1,
+          "observed_thread_total_tokens": 45558,
+          "ordinal": 2,
+          "round": 1,
+          "selected": true,
+          "turn_total_tokens": 45558
+        }
+      ],
+      "minimum_winner": {
+        "candidate_id": "r01-c01",
+        "number": 1
+      },
+      "number_mean": 3.5,
+      "numbers": [
+        6,
+        1
+      ],
+      "prompt_kind": "initial",
+      "round": 1,
+      "selector_winners_equal": true,
+      "turn_token_mean": 72116.5,
+      "turn_total_tokens": [
+        98675,
+        45558
+      ],
+      "winner_candidate_id": "r01-c01",
+      "winner_number": 1
+    },
+    {
+      "all_children_copied_expected_turns": true,
+      "all_graders_passed": true,
+      "beauty_winner": {
+        "candidate_id": "r02-c01",
+        "number": 1
+      },
+      "candidate_count": 2,
+      "candidates": [
+        {
+          "candidate_id": "r02-c00",
+          "command_execution_count": 3,
+          "copied_turn_count": 1,
+          "file_change_count": 0,
+          "grade_status": "pass",
+          "inherited_token_baseline": 45558,
+          "last_model_call_tokens": 12744,
+          "number": 1,
+          "observed_thread_total_tokens": 93897,
+          "ordinal": 1,
+          "round": 2,
+          "selected": false,
+          "turn_total_tokens": 48339
+        },
+        {
+          "candidate_id": "r02-c01",
+          "command_execution_count": 2,
+          "copied_turn_count": 1,
+          "file_change_count": 0,
+          "grade_status": "pass",
+          "inherited_token_baseline": 45558,
+          "last_model_call_tokens": 12532,
+          "number": 1,
+          "observed_thread_total_tokens": 81375,
+          "ordinal": 2,
+          "round": 2,
+          "selected": true,
+          "turn_total_tokens": 35817
+        }
+      ],
+      "minimum_winner": {
+        "candidate_id": "r02-c01",
+        "number": 1
+      },
+      "number_mean": 1.0,
+      "numbers": [
+        1,
+        1
+      ],
+      "prompt_kind": "continuation",
+      "round": 2,
+      "selector_winners_equal": true,
+      "turn_token_mean": 42078.0,
+      "turn_total_tokens": [
+        48339,
+        35817
+      ],
+      "winner_candidate_id": "r02-c01",
+      "winner_number": 1
+    }
+  ],
+  "running": [
+    {
+      "candidate_id": "r01-c00",
+      "command_execution_count": 13,
+      "copied_turn_count": 0,
+      "file_change_count": 1,
+      "grade_status": "pass",
+      "inherited_token_baseline": 0,
+      "last_model_call_tokens": 13549,
+      "number": 6,
+      "number_cumulative_mean": 6.0,
+      "observed_thread_total_tokens": 98675,
+      "ordinal": 1,
+      "round": 1,
+      "selected": false,
+      "turn_token_cumulative_mean": 98675.0,
+      "turn_total_tokens": 98675
+    },
+    {
+      "candidate_id": "r01-c01",
+      "command_execution_count": 3,
+      "copied_turn_count": 0,
+      "file_change_count": 1,
+      "grade_status": "pass",
+      "inherited_token_baseline": 0,
+      "last_model_call_tokens": 10144,
+      "number": 1,
+      "number_cumulative_mean": 3.5,
+      "observed_thread_total_tokens": 45558,
+      "ordinal": 2,
+      "round": 1,
+      "selected": true,
+      "turn_token_cumulative_mean": 72116.5,
+      "turn_total_tokens": 45558
+    },
+    {
+      "candidate_id": "r02-c00",
+      "command_execution_count": 3,
+      "copied_turn_count": 1,
+      "file_change_count": 0,
+      "grade_status": "pass",
+      "inherited_token_baseline": 45558,
+      "last_model_call_tokens": 12744,
+      "number": 1,
+      "number_cumulative_mean": 2.6666666666666665,
+      "observed_thread_total_tokens": 93897,
+      "ordinal": 1,
+      "round": 2,
+      "selected": false,
+      "turn_token_cumulative_mean": 64190.666666666664,
+      "turn_total_tokens": 48339
+    },
+    {
+      "candidate_id": "r02-c01",
+      "command_execution_count": 2,
+      "copied_turn_count": 1,
+      "file_change_count": 0,
+      "grade_status": "pass",
+      "inherited_token_baseline": 45558,
+      "last_model_call_tokens": 12532,
+      "number": 1,
+      "number_cumulative_mean": 2.25,
+      "observed_thread_total_tokens": 81375,
+      "ordinal": 2,
+      "round": 2,
+      "selected": true,
+      "turn_token_cumulative_mean": 57097.25,
+      "turn_total_tokens": 35817
+    }
+  ],
+  "runtime": {
+    "codex_sha256": "bbc3341e44c9ead340ed9570c17be936e37870f570751a941699ffd04d672827",
+    "codex_version": "codex-cli 0.149.0",
+    "grader": {
+      "name": "keynespatch.quixbugs.pytest",
+      "protocol_sha256": "e82ccea4c6f0f40baaeac3d7fd5230508c9b3c146ddeb5bf839fda194cef1aec",
+      "pytest_version": "9.1.1",
+      "python_executable_basename": "python",
+      "python_executable_sha256": "1643dacd9feaedc58f3cc581e4d22577dfe25c09b10282936186ccf0f2e61118",
+      "python_version": "3.12.3",
+      "version": 2
+    },
+    "isolated_oauth_profile": true,
+    "lowercase_transport_proxy_required": true
+  },
+  "schema_version": 1,
+  "selector": "minimum",
+  "source": {
+    "sha256": "bd3788a3558ec9449af56a24397fb02f41c82db793f12e9b58e5c8f7c496db66"
+  },
+  "task_id": "LEVENSHTEIN",
+  "turn_count": 4
+}

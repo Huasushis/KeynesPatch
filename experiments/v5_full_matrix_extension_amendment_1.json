@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "experiment": "keynespatch-v5-full-matrix-extension-amendment-1",
+  "parent": "experiments/v5_full_matrix_extension.json",
+  "parent_sha256": "bf1abeec0510c615dabe099e3276e05d89f46971318b5afccc99f7986077021f",
+  "status": "frozen-after-preregistered-eligibility-gates-and-before-new-model-generation",
+  "frozen_on": "2026-08-24",
+  "eligibility_results": [
+    {
+      "task_id": "scikit-learn__scikit-learn-13439",
+      "listed_order": 1,
+      "base_commit": "a62775e99f2a5ea3d51db7160fad783f6cd8a4c5",
+      "base_matches_task_metadata": true,
+      "gitlink_count": 0,
+      "unsupported_index_entry_count": 0,
+      "official_image_id": "sha256:0c61d64ae4c3b8a215ecc4f8efbde87dd6bb9d2583579a82b24ecc7780631775",
+      "empty_patch_status": "fail",
+      "empty_patch_baseline_sha256": "e3d01ef389a0440fe8a4df8581a439865db8acde4949ccc67661a036aeed9c70",
+      "eligible": true
+    },
+    {
+      "task_id": "sympy__sympy-11870",
+      "listed_order": 2,
+      "base_commit": "5c2e1f96a7ff562d4a778f4ca9ffc9c81557197e",
+      "base_matches_task_metadata": true,
+      "gitlink_count": 0,
+      "unsupported_index_entry_count": 0,
+      "official_image_id": "sha256:fbab7ed8fd0f31af2f041edaba8ddbc0f5571f7d021e789b8bc0057d165ccfd6",
+      "empty_patch_status": "timeout",
+      "empty_patch_timeout_seconds": 600,
+      "empty_patch_baseline_sha256": "266b24a68e9d8aa7e4f163f799fc1417cfb8d3b00e3927de6bc9c73b1c8a8383",
+      "eligible": false,
+      "reason": "The required negative-control FAIL was not observed before the frozen timeout. A timeout is not reclassified as FAIL."
+    },
+    {
+      "task_id": "pydata__xarray-4248",
+      "listed_order": 3,
+      "base_commit": "98dc1f4ea18738492e074e9e51ddfed5cd30ab94",
+      "base_matches_task_metadata": true,
+      "gitlink_count": 0,
+      "unsupported_index_entry_count": 0,
+      "official_image_id": "sha256:d16aca15c86b2ef8a698600711bfde3559f794154a0edd4ac4213edf6b6fdf73",
+      "empty_patch_status": "fail",
+      "empty_patch_baseline_sha256": "e1bcd7b3f7b02d8f8a21e632ae0b59f69bb91b7f5c34401ac994b4bfac3d4020",
+      "eligible": true
+    },
+    {
+      "task_id": "django__django-11620",
+      "listed_order": 4,
+      "base_commit": "514efa3129792ec2abb2444f3e7aeb3f21a38386",
+      "base_matches_task_metadata": true,
+      "gitlink_count": 0,
+      "unsupported_index_entry_count": 0,
+      "official_image_id": "sha256:6c99f08e757436b33640c2a68bfa4572aad8dcdfe78adf77905dc7e25945aa47",
+      "empty_patch_status": "fail",
+      "empty_patch_baseline_sha256": "1d367edfb43dd54d386b9dbe667ba00c513869c790219a28b9ec125d4baa5788",
+      "eligible": true
+    }
+  ],
+  "sympy_timeout_handling": {
+    "rerun_with_a_longer_timeout": false,
+    "reason": "The full-test runtime would make every selected trajectory step consume an uncontrolled fraction of the campaign budget; changing the gate after observing timeout would also weaken comparability.",
+    "sympy_model_cells_allocated": false
+  },
+  "replacement_amendment": {
+    "changes_parent_no_replacement_rule": true,
+    "reason": "Preserve the user-requested target of eight task instances after an infrastructure/runtime eligibility failure, before any new model cell is generated.",
+    "selection_rule": "Among official evaluation images already cached and candidate repositories already materialized before this amendment, exclude tasks already in the matrix, tasks with any prior V5 model run, and tasks that fail exact-base or regular-file gates; sort remaining task IDs lexicographically and use the first task that obtains an empty-patch FAIL within 600 seconds.",
+    "selection_uses_problem_statement": false,
+    "selection_uses_reference_or_test_patch": false,
+    "selection_uses_candidate_outcome_or_number": false,
+    "first_candidate_to_prepare": "astropy__astropy-14182",
+    "replacement_cells_if_eligible": [
+      "primary-exact-two-thirds-mean",
+      "primary-minimum",
+      "action-only-random",
+      "self-risk-minimum"
+    ]
+  },
+  "task_files_sha256": {
+    "scikit-learn__scikit-learn-13439": "f04099f31dfe17a77612737e2458ae3889b61ca1a4334832d7af1c06bbcc1746",
+    "sympy__sympy-11870": "b80c1f43644ee444782dca473990817cdf505a750c0f92312c17dcdb815608ce",
+    "pydata__xarray-4248": "283ae7650472a2e3d57eefba3c568948c015f39aeb8dc9b6de37beb5bad4f7d0",
+    "django__django-11620": "a3420b5101d15c365ba4a08453ecf569d93cbc84ce4bb0514b9c94e530f4fdf8"
+  },
+  "selection_used_new_model_output": false,
+  "all_other_parent_rules_unchanged": true
+}

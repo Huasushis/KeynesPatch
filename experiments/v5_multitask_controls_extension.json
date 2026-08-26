@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "experiment": "keynespatch-v5-multitask-controls-extension",
+  "status": "frozen-before-new-task-preparation-or-model-generation",
+  "frozen_on": "2026-08-24",
+  "motivation": "The existing current-wire record has two completed n=1 tasks, one task with primary n=4 selector arms, and no harder-task self-risk or action-only arm. It is insufficient for an efficacy or calibration claim.",
+  "benchmark": {
+    "dataset": "SWE-bench/SWE-bench_Lite",
+    "split": "test",
+    "official_harness": "swebench==5.0.2",
+    "candidate_sees_reference_patch": false,
+    "candidate_sees_test_patch": false,
+    "candidate_sees_eval_script": false,
+    "require_exact_dataset_base": true,
+    "require_official_cached_evaluation_image": true,
+    "require_empty_patch_failure": true
+  },
+  "runtime": {
+    "model": "gpt-5.6-luna",
+    "effort": "max",
+    "codex_version": "codex-cli 0.149.0",
+    "codex_sha256": "bbc3341e44c9ead340ed9570c17be936e37870f570751a941699ffd04d672827",
+    "step_wire_format": "ordered-sequence-v2",
+    "dynamic_tool_schema_sha256": "a1e9a5985f428cad7ae5a30e7112ea86e55bfee9a6b96f2bf45a5e4a4ea2d96f",
+    "history_mode": "fresh-step",
+    "maximum": 1000,
+    "max_steps": 10,
+    "physical_concurrency": 2,
+    "campaigns_per_oauth_profile_concurrently": 1,
+    "dedicated_oauth_profile": true,
+    "controlled_clean": true,
+    "tie_priority_block_excludes_policy": true
+  },
+  "existing_task_cells_to_add": [
+    {
+      "task_id": "pytest-dev__pytest-5495",
+      "cells": [
+        {"protocol": "self-risk", "policy": "self-risk", "width": 4},
+        {"protocol": "action-only", "policy": "random", "width": 4}
+      ]
+    },
+    {
+      "task_id": "django__django-15996",
+      "cells": [
+        {"protocol": "primary", "policy": "minimum", "width": 4},
+        {"protocol": "primary", "policy": "beauty", "width": 4},
+        {"protocol": "self-risk", "policy": "self-risk", "width": 4},
+        {"protocol": "action-only", "policy": "random", "width": 4}
+      ]
+    }
+  ],
+  "new_task_preparation_order": [
+    "matplotlib__matplotlib-18869",
+    "mwaskom__seaborn-3010",
+    "scikit-learn__scikit-learn-13439",
+    "sympy__sympy-11870"
+  ],
+  "new_task_selection_rule": {
+    "basis": "Repository-diverse official SWE-bench Lite evaluation images cached before freezing; fixed listed order.",
+    "problem_statement_used_for_selection": false,
+    "reference_or_test_patch_used_for_selection": false,
+    "candidate_outcome_or_number_used_for_selection": false,
+    "prepare_every_listed_task": true,
+    "eligible_if": [
+      "answer-free base preparation passes exact-content integrity",
+      "base contains only regular files supported by the worktree exporter",
+      "empty patch official grade is fail"
+    ],
+    "model_cells": "Run the first two eligible tasks in listed order, independent of later model outcome."
+  },
+  "new_task_cells": [
+    {"protocol": "primary", "policy": "minimum", "width": 1, "purpose": "trajectory screen"},
+    {"protocol": "primary", "policy": "minimum", "width": 4},
+    {"protocol": "primary", "policy": "beauty", "width": 4}
+  ],
+  "independence": {
+    "share_candidate_pool_between_cells": false,
+    "share_threads_between_cells": false,
+    "share_summaries_between_cells": false,
+    "share_worktrees_between_cells": false,
+    "share_patches_between_cells": false,
+    "same_pool_counterfactual_is_diagnostic_only": true,
+    "independent_unit": "SWE-bench task"
+  },
+  "self_risk_definition": "number / 1000 is the predicted probability that the repository state after the proposed action fails the frozen grader",
+  "self_risk_calibration": {
+    "eligible_candidate_outcomes": "Only candidate post-action states with an actually observed or deterministic identical-patch grader outcome.",
+    "unexecuted_loser_patch_outcomes_are_missing": true,
+    "metrics": ["count", "mean prediction", "Brier score", "calibration table"]
+  },
+  "failure_and_missing_policy": {
+    "invalid_or_missing_number_is_never_imputed": true,
+    "failed_proposal_turn_is_interrupted_before_cleanup": true,
+    "missing_token_usage_is_null": true,
+    "preparation_or_protocol_failure_is_not_a_task_outcome": true,
+    "historical_results_are_not_rewritten": true
+  },
+  "reporting": {
+    "minimum_primary_selector_task_replicates_if_all_cells_complete": 4,
+    "harder_self_risk_task_replicates_if_all_cells_complete": 2,
+    "harder_action_only_task_replicates_if_all_cells_complete": 2,
+    "report_every_allocated_cell": true,
+    "effect_claim": false,
+    "pilot_only": true
+  }
+}

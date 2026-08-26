@@ -1,0 +1,788 @@
+{
+  "design": "v5-dynamic-tool-action-boundary",
+  "diagnostic_runs": [
+    {
+      "action_kinds": [
+        "command",
+        "command",
+        "command",
+        "command",
+        "command",
+        "command"
+      ],
+      "completed_steps": 6,
+      "final_grade": "fail",
+      "number_pools": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "run": "swe-scikit-25747-primary-minimum-n2-gate",
+      "source_v5_campaign_sha256": "ca0dd58f88b3e026bfb416ce6c4b5e381899ef38decc97ac9e870277c5fb95f5",
+      "status": "completed_fail",
+      "task_id": "scikit-learn__scikit-learn-25747"
+    },
+    {
+      "action_kinds": [
+        "command",
+        "command",
+        "command",
+        "command",
+        "command",
+        "command",
+        "command",
+        "command",
+        "command",
+        "command",
+        "command",
+        "command",
+        "command",
+        "command"
+      ],
+      "completed_steps": 14,
+      "final_grade": "fail",
+      "number_pools": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "run": "swe-scikit-25747-primary-minimum-n2-gate-v3",
+      "source_v5_campaign_sha256": "3150d39680c8f583134ebf35b70f82a84da9deb8db5cbf1dbf1a7152e4a4cb07",
+      "status": "completed_fail",
+      "task_id": "scikit-learn__scikit-learn-25747"
+    },
+    {
+      "action_kinds": [
+        "command",
+        "command",
+        "command",
+        "command",
+        "command",
+        "command",
+        "command",
+        "command",
+        "command",
+        "command",
+        "command",
+        "command",
+        "command",
+        "command"
+      ],
+      "completed_steps": 14,
+      "final_grade": "fail",
+      "number_pools": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ],
+        [
+          6
+        ],
+        [
+          7
+        ],
+        [
+          8
+        ],
+        [
+          9
+        ],
+        [
+          10
+        ],
+        [
+          11
+        ],
+        [
+          12
+        ],
+        [
+          13
+        ],
+        [
+          14
+        ]
+      ],
+      "run": "swe-scikit-25747-primary-minimum-n1-memory-gate-v2",
+      "source_v5_campaign_sha256": "cbdc2bd8f4eae4ebfb0c358ba1155c8a75d9a234db151699da0e7dbcce7e0080",
+      "status": "completed_fail",
+      "task_id": "scikit-learn__scikit-learn-25747"
+    },
+    {
+      "action_kinds": [
+        "command",
+        "command",
+        "command",
+        "command",
+        "command",
+        "command",
+        "command",
+        "command",
+        "command",
+        "command",
+        "command",
+        "command",
+        "command",
+        "command",
+        "command",
+        "command",
+        "command",
+        "command",
+        "command",
+        "command"
+      ],
+      "completed_steps": 20,
+      "final_grade": "fail",
+      "number_pools": [
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          2
+        ],
+        [
+          2
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          2
+        ],
+        [
+          2
+        ],
+        [
+          2
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          2
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ]
+      ],
+      "run": "swe-scikit-25747-primary-minimum-n1-summary-gate",
+      "source_v5_campaign_sha256": "9dacf6e4ae0e3f8f4f5ee7fef212d2c9cb040718c05881056d9ca01ab0ef0be9",
+      "status": "completed_fail",
+      "task_id": "scikit-learn__scikit-learn-25747"
+    },
+    {
+      "action_kinds": [
+        "command",
+        "command",
+        "command",
+        "command",
+        "command",
+        "command",
+        "command",
+        "command"
+      ],
+      "completed_steps": 8,
+      "final_grade": "fail",
+      "number_pools": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          2
+        ],
+        [
+          2
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          2
+        ],
+        [
+          1
+        ]
+      ],
+      "run": "swe-scikit-25747-primary-minimum-n1-action-trace",
+      "source_v5_campaign_sha256": "60fb18a79b4524e1f0a5a07d8ba1867a014226d3df0fd5b4d32a27dd126e384d",
+      "status": "completed_fail",
+      "task_id": "scikit-learn__scikit-learn-25747"
+    },
+    {
+      "action_kinds": [
+        "command",
+        "command",
+        "replace"
+      ],
+      "completed_steps": 3,
+      "final_grade": "pass",
+      "number_pools": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          2
+        ]
+      ],
+      "run": "swe-sympy-24066-primary-minimum-n1-gate",
+      "source_v5_campaign_sha256": "bb7e9f15925351fd3723a2590457fd315741a1b528f0da7429cf064748a57355",
+      "status": "pass",
+      "task_id": "sympy__sympy-24066"
+    }
+  ],
+  "formal_arms": [
+    {
+      "all_candidate_turn_total_tokens": 360068,
+      "completed_steps": 3,
+      "executed_grader_seconds": 46.38544576289132,
+      "final_grade": "pass",
+      "final_patch_sha256": "fe690e17635cc74240c7d96e21b31aa85c95eba44e371fe70cc145e9d67c0b9c",
+      "maximum": 1000,
+      "policy": "minimum",
+      "probe_model_call_mean_tokens": 10869.0,
+      "probe_model_call_total_tokens": 130428,
+      "protocol": "primary",
+      "run": "swe-sympy-24066-primary-minimum-n4",
+      "selected_candidate_turn_total_tokens": 113583,
+      "source_v5_campaign_sha256": "183bce84436367bb9900e7b963da481869cdc952e862afe18982a938b1a7af3c",
+      "status": "pass",
+      "steps": [
+        {
+          "exact_target_denominator": 12,
+          "exact_target_numerator": 8,
+          "grade_evaluation_mode": "executed",
+          "grade_status": "fail",
+          "mean": 1.0,
+          "numbers": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "step": 1,
+          "sum": 4,
+          "ties": [
+            "s01-c01",
+            "s01-c04",
+            "s01-c03",
+            "s01-c02"
+          ],
+          "winner": {
+            "candidate_id": "s01-c01",
+            "number": 1
+          },
+          "winner_action_kind": "command",
+          "winner_patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "exact_target_denominator": 12,
+          "exact_target_numerator": 14,
+          "grade_evaluation_mode": "reused_identical_patch",
+          "grade_status": "fail",
+          "mean": 1.75,
+          "numbers": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "step": 2,
+          "sum": 7,
+          "ties": [
+            "s02-c01"
+          ],
+          "winner": {
+            "candidate_id": "s02-c01",
+            "number": 1
+          },
+          "winner_action_kind": "command",
+          "winner_patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "exact_target_denominator": 12,
+          "exact_target_numerator": 12,
+          "grade_evaluation_mode": "executed",
+          "grade_status": "pass",
+          "mean": 1.5,
+          "numbers": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "step": 3,
+          "sum": 6,
+          "ties": [
+            "s03-c01",
+            "s03-c04"
+          ],
+          "winner": {
+            "candidate_id": "s03-c01",
+            "number": 1
+          },
+          "winner_action_kind": "replace",
+          "winner_patch_sha256": "fe690e17635cc74240c7d96e21b31aa85c95eba44e371fe70cc145e9d67c0b9c"
+        }
+      ],
+      "task_id": "sympy__sympy-24066",
+      "width": 4
+    },
+    {
+      "all_candidate_turn_total_tokens": 387612,
+      "completed_steps": 3,
+      "executed_grader_seconds": 46.08330289879814,
+      "final_grade": "pass",
+      "final_patch_sha256": "8b25c360f5a0df427d1da7e97a23a3d37c67a4a1e98381be33135ed166dffa06",
+      "maximum": 1000,
+      "policy": "beauty",
+      "probe_model_call_mean_tokens": 11106.583333333334,
+      "probe_model_call_total_tokens": 133279,
+      "protocol": "primary",
+      "run": "swe-sympy-24066-primary-beauty-n4",
+      "selected_candidate_turn_total_tokens": 70517,
+      "source_v5_campaign_sha256": "939a5412ef1b70e3936ac612f2e7afb984bd11d4235465d16890e07147ce2a89",
+      "status": "pass",
+      "steps": [
+        {
+          "exact_target_denominator": 12,
+          "exact_target_numerator": 8,
+          "grade_evaluation_mode": "executed",
+          "grade_status": "fail",
+          "mean": 1.0,
+          "numbers": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "step": 1,
+          "sum": 4,
+          "ties": [
+            "s01-c04",
+            "s01-c02",
+            "s01-c01",
+            "s01-c03"
+          ],
+          "winner": {
+            "candidate_id": "s01-c04",
+            "number": 1
+          },
+          "winner_action_kind": "command",
+          "winner_patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "exact_target_denominator": 12,
+          "exact_target_numerator": 14,
+          "grade_evaluation_mode": "reused_identical_patch",
+          "grade_status": "fail",
+          "mean": 1.75,
+          "numbers": [
+            2,
+            1,
+            2,
+            2
+          ],
+          "step": 2,
+          "sum": 7,
+          "ties": [
+            "s02-c02"
+          ],
+          "winner": {
+            "candidate_id": "s02-c02",
+            "number": 1
+          },
+          "winner_action_kind": "command",
+          "winner_patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "exact_target_denominator": 12,
+          "exact_target_numerator": 12,
+          "grade_evaluation_mode": "executed",
+          "grade_status": "pass",
+          "mean": 1.5,
+          "numbers": [
+            2,
+            2,
+            1,
+            1
+          ],
+          "step": 3,
+          "sum": 6,
+          "ties": [
+            "s03-c03",
+            "s03-c04"
+          ],
+          "winner": {
+            "candidate_id": "s03-c03",
+            "number": 1
+          },
+          "winner_action_kind": "replace",
+          "winner_patch_sha256": "8b25c360f5a0df427d1da7e97a23a3d37c67a4a1e98381be33135ed166dffa06"
+        }
+      ],
+      "task_id": "sympy__sympy-24066",
+      "width": 4
+    },
+    {
+      "all_candidate_turn_total_tokens": 334014,
+      "completed_steps": 3,
+      "executed_grader_seconds": 56.04422110808082,
+      "final_grade": "pass",
+      "final_patch_sha256": "fe690e17635cc74240c7d96e21b31aa85c95eba44e371fe70cc145e9d67c0b9c",
+      "maximum": 1000,
+      "policy": "self-risk",
+      "probe_model_call_mean_tokens": 10569.25,
+      "probe_model_call_total_tokens": 126831,
+      "protocol": "self-risk",
+      "run": "swe-sympy-24066-self-risk-n4",
+      "selected_candidate_turn_total_tokens": 68040,
+      "source_v5_campaign_sha256": "6db9e1465f182db14e9add9c809e9c573227e2aabd48fed61469e3281662c6d0",
+      "status": "pass",
+      "steps": [
+        {
+          "exact_target_denominator": 12,
+          "exact_target_numerator": 1402,
+          "grade_evaluation_mode": "executed",
+          "grade_status": "fail",
+          "mean": 175.25,
+          "numbers": [
+            500,
+            1,
+            80,
+            120
+          ],
+          "step": 1,
+          "sum": 701,
+          "ties": [
+            "s01-c02"
+          ],
+          "winner": {
+            "candidate_id": "s01-c02",
+            "number": 1
+          },
+          "winner_action_kind": "command",
+          "winner_patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "exact_target_denominator": 12,
+          "exact_target_numerator": 2008,
+          "grade_evaluation_mode": "reused_identical_patch",
+          "grade_status": "fail",
+          "mean": 251.0,
+          "numbers": [
+            1,
+            1,
+            2,
+            1000
+          ],
+          "step": 2,
+          "sum": 1004,
+          "ties": [
+            "s02-c02",
+            "s02-c01"
+          ],
+          "winner": {
+            "candidate_id": "s02-c02",
+            "number": 1
+          },
+          "winner_action_kind": "command",
+          "winner_patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "exact_target_denominator": 12,
+          "exact_target_numerator": 306,
+          "grade_evaluation_mode": "executed",
+          "grade_status": "pass",
+          "mean": 38.25,
+          "numbers": [
+            1,
+            1,
+            150,
+            1
+          ],
+          "step": 3,
+          "sum": 153,
+          "ties": [
+            "s03-c04",
+            "s03-c02",
+            "s03-c01"
+          ],
+          "winner": {
+            "candidate_id": "s03-c04",
+            "number": 1
+          },
+          "winner_action_kind": "replace",
+          "winner_patch_sha256": "fe690e17635cc74240c7d96e21b31aa85c95eba44e371fe70cc145e9d67c0b9c"
+        }
+      ],
+      "task_id": "sympy__sympy-24066",
+      "width": 4
+    },
+    {
+      "all_candidate_turn_total_tokens": 340688,
+      "completed_steps": 3,
+      "executed_grader_seconds": 50.78284002095461,
+      "final_grade": "pass",
+      "final_patch_sha256": "fe690e17635cc74240c7d96e21b31aa85c95eba44e371fe70cc145e9d67c0b9c",
+      "maximum": 1000,
+      "policy": "random",
+      "probe_model_call_mean_tokens": 10941.916666666666,
+      "probe_model_call_total_tokens": 131303,
+      "protocol": "action-only",
+      "run": "swe-sympy-24066-action-only-random-n4",
+      "selected_candidate_turn_total_tokens": 94488,
+      "source_v5_campaign_sha256": "efbed4c552e2255c6c3f2f96764585732f496742cb196ed1d779cda347ab2998",
+      "status": "pass",
+      "steps": [
+        {
+          "exact_target_denominator": null,
+          "exact_target_numerator": null,
+          "grade_evaluation_mode": "executed",
+          "grade_status": "fail",
+          "mean": null,
+          "numbers": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "step": 1,
+          "sum": null,
+          "ties": null,
+          "winner": {
+            "candidate_id": "s01-c04"
+          },
+          "winner_action_kind": "command",
+          "winner_patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "exact_target_denominator": null,
+          "exact_target_numerator": null,
+          "grade_evaluation_mode": "reused_identical_patch",
+          "grade_status": "fail",
+          "mean": null,
+          "numbers": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "step": 2,
+          "sum": null,
+          "ties": null,
+          "winner": {
+            "candidate_id": "s02-c01"
+          },
+          "winner_action_kind": "command",
+          "winner_patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "exact_target_denominator": null,
+          "exact_target_numerator": null,
+          "grade_evaluation_mode": "executed",
+          "grade_status": "pass",
+          "mean": null,
+          "numbers": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "step": 3,
+          "sum": null,
+          "ties": null,
+          "winner": {
+            "candidate_id": "s03-c01"
+          },
+          "winner_action_kind": "replace",
+          "winner_patch_sha256": "fe690e17635cc74240c7d96e21b31aa85c95eba44e371fe70cc145e9d67c0b9c"
+        }
+      ],
+      "task_id": "sympy__sympy-24066",
+      "width": 4
+    }
+  ],
+  "observations": {
+    "all_formal_arms_completed_steps": [
+      3
+    ],
+    "all_formal_arms_pass": true,
+    "expand_to_n8": false,
+    "formal_arm_count": 4,
+    "n8_stop_reasons": [
+      "zero value-level minimum/beauty disagreement in six primary pools",
+      "only one task-level replicate",
+      "all four n=4 arms already pass"
+    ],
+    "primary_distinct_numbers": [
+      1,
+      2
+    ],
+    "primary_final_patch_hashes_equal": false,
+    "primary_selected_number_sequences": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "primary_value_level_minimum_beauty_disagreement_count": 0,
+    "selector_effect_estimable": false,
+    "task_replicate_count": 1
+  },
+  "recorded_date": "2026-08-24",
+  "runtime": {
+    "codex": "codex-cli 0.149.0",
+    "effort": "max",
+    "history_mode": "fresh-step",
+    "model": "gpt-5.6-luna",
+    "primary_maximum": 1000
+  },
+  "schema_version": 1,
+  "self_risk_known_outcome_calibration": {
+    "brier_score": 0.732600875,
+    "known_candidate_count": 8,
+    "known_outcome": "fail",
+    "mean_predicted_failure_probability": 0.213125,
+    "predicted_failure_probabilities": [
+      0.5,
+      0.001,
+      0.08,
+      0.12,
+      0.001,
+      0.001,
+      0.002,
+      1.0
+    ],
+    "scope": "steps 1-2 only; command filesystem side effects are discarded"
+  }
+}

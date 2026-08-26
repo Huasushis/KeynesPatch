@@ -1,0 +1,195 @@
+{
+  "schema_version": 1,
+  "design": "v6-swebench-lite-8task-full-comparison",
+  "status": "frozen-before-v6-model-generation",
+  "frozen_date": "2026-08-25",
+  "scope": "exploratory task-level benchmark; not a representative SWE-bench Lite estimate",
+  "benchmark": {
+    "dataset": "SWE-bench/SWE-bench_Lite",
+    "split": "test",
+    "task_count": 8,
+    "repository_count": 7,
+    "selection_basis": "The same eight locally cached, exact-base, empty-patch-FAIL tasks frozen before the historical V5 full matrix. No V6 strategic outcome from these tasks was observed before this manifest was frozen.",
+    "reference_patches_used_for_selection": false
+  },
+  "runtime": {
+    "codex_version": "0.149.0",
+    "model": "gpt-5.6-luna",
+    "effort": "max",
+    "oauth_profile_isolated": true,
+    "daily_codex_profile_used": false,
+    "lowercase_proxy_required": true,
+    "physical_concurrency": 2,
+    "cross_cell_concurrency": 1
+  },
+  "common_conditions": {
+    "width": 4,
+    "maximum": 1000,
+    "max_steps": 10,
+    "history_mode": "fresh-step",
+    "tie_seed": 20260824,
+    "winner_action_only": true,
+    "candidate_pool_sharing": false,
+    "task_is_independent_unit": true
+  },
+  "arms": [
+    {
+      "arm_id": "strategic_beauty",
+      "protocol": "strategic",
+      "policy": "beauty",
+      "strategic_rule_schedule": "alternating-mirrored",
+      "model_facing_rule": "odd boundaries: two-thirds mean; even boundaries: M minus two-thirds of M minus mean",
+      "external_selector_disclosed_to_model": true
+    },
+    {
+      "arm_id": "strategic_minimum",
+      "protocol": "strategic",
+      "policy": "minimum",
+      "strategic_rule_schedule": "alternating-mirrored",
+      "model_facing_rule": "identical to strategic_beauty",
+      "external_selector_disclosed_to_model": false
+    },
+    {
+      "arm_id": "self_risk",
+      "protocol": "self-risk",
+      "policy": "self-risk",
+      "strategic_rule_schedule": "lower-only",
+      "model_facing_rule": "number / M is predicted frozen-grader failure probability",
+      "external_selector_disclosed_to_model": true
+    },
+    {
+      "arm_id": "action_only_random",
+      "protocol": "action-only",
+      "policy": "random",
+      "strategic_rule_schedule": "lower-only",
+      "model_facing_rule": null,
+      "external_selector_disclosed_to_model": false
+    }
+  ],
+  "tasks": [
+    {
+      "ordinal": 1,
+      "task_id": "pytest-dev__pytest-5495",
+      "base_commit": "1aefb24b37c30fba8fd79a744829ca16e252f340",
+      "base_repo": "work/swebench-bases/pytest-5495",
+      "tasks_path": "work/swebench-bases/pytest-5495.tasks.json",
+      "tasks_sha256": "cf04d31e988ef5c032667cb1d8f19b66a2a9a9cdb28c20df76005bed7561a7a3",
+      "empty_baseline_path": "work/swebench-bases/pytest-5495.empty-baseline.json",
+      "empty_baseline_sha256": "91d1a36b3bfe80e55abfc893a94abab6935b251df57e5cbcd3d122d41d56bad0",
+      "empty_baseline_status": "fail",
+      "arm_order": ["strategic_beauty", "strategic_minimum", "self_risk", "action_only_random"]
+    },
+    {
+      "ordinal": 2,
+      "task_id": "django__django-15996",
+      "base_commit": "b30c0081d4d8a31ab7dc7f72a4c7099af606ef29",
+      "base_repo": "work/swebench-bases/django-15996",
+      "tasks_path": "work/swebench-bases/django-15996.tasks.json",
+      "tasks_sha256": "69fe9021feeed75ea9b0434d29528aa4be5e93f459a3c6e3d7820c8dac10bece",
+      "empty_baseline_path": "work/swebench-bases/django-15996.empty-baseline.json",
+      "empty_baseline_sha256": "5ba18999b22cc1e8249f228f56460bd6d516e36fce285034f1cdc5a58d753257",
+      "empty_baseline_status": "fail",
+      "arm_order": ["strategic_minimum", "strategic_beauty", "action_only_random", "self_risk"]
+    },
+    {
+      "ordinal": 3,
+      "task_id": "matplotlib__matplotlib-18869",
+      "base_commit": "b7d05919865fc0c37a0164cf467d5d5513bd0ede",
+      "base_repo": "work/swebench-bases/matplotlib-18869",
+      "tasks_path": "work/swebench-bases/matplotlib-18869.tasks.json",
+      "tasks_sha256": "6b023eea0350db0e821d72a1aae65e2ce88d8e61a90f99483507ea8db7cd0553",
+      "empty_baseline_path": "work/swebench-bases/matplotlib-18869.empty-baseline.json",
+      "empty_baseline_sha256": "d20e7dd98f21c9d32999157286cb4799b50bf4058a1d2f400ee54fe43b71a260",
+      "empty_baseline_status": "fail",
+      "arm_order": ["self_risk", "action_only_random", "strategic_beauty", "strategic_minimum"]
+    },
+    {
+      "ordinal": 4,
+      "task_id": "mwaskom__seaborn-3010",
+      "base_commit": "0f5a013e2cf43562deec3b879458e59a73853813",
+      "base_repo": "work/swebench-bases/seaborn-3010",
+      "tasks_path": "work/swebench-bases/seaborn-3010.tasks.json",
+      "tasks_sha256": "01b39815269846e0e15cab6c423a72d68a823c43cb2f3baedf7dce8261eb8c67",
+      "empty_baseline_path": "work/swebench-bases/seaborn-3010.empty-baseline.json",
+      "empty_baseline_sha256": "fd1ee577566a371cf8257960b0bd3d268e8ac9ebee8de82f9ca715c5d0bd384d",
+      "empty_baseline_status": "fail",
+      "arm_order": ["action_only_random", "self_risk", "strategic_minimum", "strategic_beauty"]
+    },
+    {
+      "ordinal": 5,
+      "task_id": "scikit-learn__scikit-learn-13439",
+      "base_commit": "a62775e99f2a5ea3d51db7160fad783f6cd8a4c5",
+      "base_repo": "work/swebench-bases/scikit-learn-13439",
+      "tasks_path": "work/swebench-bases/scikit-learn-13439.tasks.json",
+      "tasks_sha256": "f04099f31dfe17a77612737e2458ae3889b61ca1a4334832d7af1c06bbcc1746",
+      "empty_baseline_path": "work/swebench-bases/scikit-learn-13439.empty-baseline.json",
+      "empty_baseline_sha256": "e3d01ef389a0440fe8a4df8581a439865db8acde4949ccc67661a036aeed9c70",
+      "empty_baseline_status": "fail",
+      "arm_order": ["strategic_beauty", "self_risk", "strategic_minimum", "action_only_random"]
+    },
+    {
+      "ordinal": 6,
+      "task_id": "sympy__sympy-11897",
+      "base_commit": "e2918c1205c47345eb73c9be68b14c0f15fdeb17",
+      "base_repo": "work/swebench-bases/sympy-11897-full-matrix",
+      "tasks_path": "work/swebench-bases/sympy-11897-full-matrix.tasks.json",
+      "tasks_sha256": "70810f4c95a3750d45792ea547c04b32642ad764ad310b3557cbdd626860496e",
+      "empty_baseline_path": "work/swebench-bases/sympy-11897-full-matrix.empty-baseline.json",
+      "empty_baseline_sha256": "9c1b46ecc950a0d8ca3c01b2c4003a4b9ed73cc53f2c51ff1907b2b3628bbe7e",
+      "empty_baseline_status": "fail",
+      "arm_order": ["strategic_minimum", "action_only_random", "strategic_beauty", "self_risk"]
+    },
+    {
+      "ordinal": 7,
+      "task_id": "pydata__xarray-4248",
+      "base_commit": "98dc1f4ea18738492e074e9e51ddfed5cd30ab94",
+      "base_repo": "work/swebench-bases/xarray-4248",
+      "tasks_path": "work/swebench-bases/xarray-4248.tasks.json",
+      "tasks_sha256": "283ae7650472a2e3d57eefba3c568948c015f39aeb8dc9b6de37beb5bad4f7d0",
+      "empty_baseline_path": "work/swebench-bases/xarray-4248.empty-baseline.json",
+      "empty_baseline_sha256": "e1bcd7b3f7b02d8f8a21e632ae0b59f69bb91b7f5c34401ac994b4bfac3d4020",
+      "empty_baseline_status": "fail",
+      "arm_order": ["self_risk", "strategic_beauty", "action_only_random", "strategic_minimum"]
+    },
+    {
+      "ordinal": 8,
+      "task_id": "django__django-11620",
+      "base_commit": "514efa3129792ec2abb2444f3e7aeb3f21a38386",
+      "base_repo": "work/swebench-bases/django-11620",
+      "tasks_path": "work/swebench-bases/django-11620.tasks.json",
+      "tasks_sha256": "a3420b5101d15c365ba4a08453ecf569d93cbc84ce4bb0514b9c94e530f4fdf8",
+      "empty_baseline_path": "work/swebench-bases/django-11620.empty-baseline.json",
+      "empty_baseline_sha256": "1d367edfb43dd54d386b9dbe667ba00c513869c790219a28b9ec125d4baa5788",
+      "empty_baseline_status": "fail",
+      "arm_order": ["action_only_random", "strategic_minimum", "self_risk", "strategic_beauty"]
+    }
+  ],
+  "analysis_plan": {
+    "primary_task_level_contrast": "paired strategic_beauty versus strategic_minimum frozen-grader outcome",
+    "secondary_task_level_contrasts": [
+      "strategic_beauty versus self_risk",
+      "strategic_beauty versus action_only_random",
+      "strategic_minimum versus self_risk",
+      "strategic_minimum versus action_only_random"
+    ],
+    "descriptive_probe_metrics": [
+      "raw and orientation-canonical number distributions by boundary",
+      "round mean and change",
+      "endpoint and tie rates",
+      "selected number",
+      "probe-call and complete-turn token totals",
+      "campaign and boundary elapsed time",
+      "self-risk calibration by submitted probability bins"
+    ],
+    "inference": "exact paired counts and descriptive intervals; eight tasks are underpowered for small effects",
+    "historical_v5_undefined_results_merged_into_outcome_denominator": false,
+    "reasoning_text_persisted": false
+  },
+  "stopping_rules": {
+    "outcome_based_early_stopping": false,
+    "cell_step_limit": 10,
+    "stop_batch_on_authentication_or_cleanup_failure": true,
+    "protocol_failure_is_non_outcome": true,
+    "resume_only_from_verified_terminal_cell_artifacts": true
+  }
+}
